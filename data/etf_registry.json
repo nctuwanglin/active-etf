@@ -205,7 +205,7 @@
   "market": "tw",
   "name": "主動群益台灣強棒",
   "status": "active",
-  "tw_weight": 100.01
+  "tw_weight": 100.05
  },
  "00983A": {
   "adapter": "ctbc",
@@ -303,7 +303,7 @@
   "market": "tw",
   "name": "主動群益科技創新",
   "status": "active",
-  "tw_weight": 96.54
+  "tw_weight": 97.13
  },
  "00993A": {
   "adapter": "allianz",
