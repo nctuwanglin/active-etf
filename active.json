@@ -1,5 +1,5 @@
 {
- "build_id": "304f833706d6",
+ "build_id": "86da107990eb",
  "consensus": {
   "decrease": [
    {
@@ -86,13 +86,14 @@
  },
  "crosslinks": {
   "dispo": [
-   "3259",
+   "2313",
+   "2485",
    "3653",
    "3691",
    "5013",
    "6225",
-   "7827",
-   "7856",
+   "6908",
+   "7717",
    "9103"
   ],
   "notes": {
@@ -3874,7 +3875,7 @@
    "premium_pct": -0.59,
    "quote_date": "2026-12-04",
    "scale": 7149122544.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00418A": {
    "close": 9.25,
@@ -6361,24 +6362,7 @@
   "00987A": {
    "close": 13.13,
    "data_date": "2026-12-04",
-   "events": [
-    {
-     "adjusted_shares_delta": -162000.0,
-     "code": "4991",
-     "common_holdings_count": 24,
-     "daily_comparable": true,
-     "from_date": "2026-12-03",
-     "method": "median-v1",
-     "name": "環宇 -KY",
-     "prev_shares": 162000,
-     "prev_weight": 2.2218,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -162000,
-     "to_date": "2026-12-04",
-     "type": "REMOVE"
-    }
-   ],
+   "events": [],
    "holders": null,
    "holdings": [
     {
@@ -6534,7 +6518,7 @@
    "premium_pct": -0.15,
    "quote_date": "2026-12-04",
    "scale": 2047041473.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00991A": {
    "close": 13.3,
@@ -15062,25 +15046,6 @@
    "total_value": 323944500,
    "total_weight": 0.11
   },
-  "4991": {
-   "close": 282.5,
-   "etf_count": 0,
-   "etfs": [],
-   "name": "環宇 -KY",
-   "quote_date": "2026-12-04",
-   "recent_events": [
-    {
-     "date": "2026-12-04",
-     "etf": "00987A",
-     "from_date": "2026-12-03",
-     "to_date": "2026-12-04",
-     "type": "REMOVE"
-    }
-   ],
-   "total_shares": 0,
-   "total_value": 0,
-   "total_weight": 0.0
-  },
   "5274": {
    "close": 12135.0,
    "etf_count": 18,
@@ -17852,6 +17817,6 @@
    "total_weight": 0.22
   }
  },
- "trend_build_id": "0836fe330bdfd055",
+ "trend_build_id": "aea7486cef6b9ff3",
  "updated": "2026-12-04"
 }
