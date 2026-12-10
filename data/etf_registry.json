@@ -177,6 +177,24 @@
   "status": "active",
   "tw_weight": 40.43
  },
+ "00421A": {
+  "adapter": "jpmorgan",
+  "code": "00421A",
+  "first_snapshot_date": null,
+  "issuer": "摩根",
+  "market": "foreign",
+  "name": "主動摩根日本鑫收",
+  "status": "active"
+ },
+ "00422A": {
+  "adapter": "jpmorgan",
+  "code": "00422A",
+  "first_snapshot_date": null,
+  "issuer": "摩根",
+  "market": "tw",
+  "name": "主動摩根歐洲鑫收",
+  "status": "active"
+ },
  "00980A": {
   "adapter": "nomura",
   "code": "00980A",
@@ -185,7 +203,7 @@
   "market": "tw",
   "name": "主動野村臺灣優選",
   "status": "active",
-  "tw_weight": 93.38
+  "tw_weight": 93.35
  },
  "00981A": {
   "adapter": "president",
@@ -224,7 +242,7 @@
   "market": "tw",
   "name": "主動安聯台灣高息",
   "status": "active",
-  "tw_weight": 98.49
+  "tw_weight": 98.55
  },
  "00985A": {
   "adapter": "nomura",
@@ -234,7 +252,7 @@
   "market": "tw",
   "name": "主動野村台灣50",
   "status": "active",
-  "tw_weight": 92.44
+  "tw_weight": 92.35
  },
  "00986A": {
   "adapter": "taishin",
@@ -313,7 +331,7 @@
   "market": "tw",
   "name": "主動安聯台灣",
   "status": "active",
-  "tw_weight": 95.1
+  "tw_weight": 94.76
  },
  "00994A": {
   "adapter": "firstsec",
@@ -364,6 +382,6 @@
   "market": "tw",
   "name": "主動野村臺灣高息",
   "status": "active",
-  "tw_weight": 93.48
+  "tw_weight": 92.91
  }
 }
