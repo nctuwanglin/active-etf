@@ -222,7 +222,7 @@
   "market": "tw",
   "name": "主動野村臺灣優選",
   "status": "active",
-  "tw_weight": 93.35
+  "tw_weight": 93.38
  },
  "00981A": {
   "adapter": "president",
@@ -261,7 +261,7 @@
   "market": "tw",
   "name": "主動安聯台灣高息",
   "status": "active",
-  "tw_weight": 98.55
+  "tw_weight": 98.51
  },
  "00985A": {
   "adapter": "nomura",
@@ -271,7 +271,7 @@
   "market": "tw",
   "name": "主動野村台灣50",
   "status": "active",
-  "tw_weight": 92.35
+  "tw_weight": 93.39
  },
  "00986A": {
   "adapter": "taishin",
@@ -350,7 +350,7 @@
   "market": "tw",
   "name": "主動安聯台灣",
   "status": "active",
-  "tw_weight": 94.76
+  "tw_weight": 94.82
  },
  "00994A": {
   "adapter": "firstsec",
@@ -401,6 +401,6 @@
   "market": "tw",
   "name": "主動野村臺灣高息",
   "status": "active",
-  "tw_weight": 92.91
+  "tw_weight": 92.96
  }
 }

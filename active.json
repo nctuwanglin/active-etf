@@ -1,7 +1,18 @@
 {
- "build_id": "3c162e42a227",
+ "build_id": "689f5b58492c",
  "consensus": {
   "decrease": [
+   {
+    "code": "2303",
+    "etfs": [
+     "00985A",
+     "00995A"
+    ],
+    "from_date": "2026-12-09",
+    "name": "聯華電子",
+    "shares_delta": -1939000,
+    "to_date": "2026-12-10"
+   },
    {
     "code": "2330",
     "etfs": [
@@ -22,6 +33,17 @@
     "from_date": "2026-12-09",
     "name": "台燿",
     "shares_delta": -327000.0,
+    "to_date": "2026-12-10"
+   },
+   {
+    "code": "6488",
+    "etfs": [
+     "00403A",
+     "00985A"
+    ],
+    "from_date": "2026-12-09",
+    "name": "環球晶",
+    "shares_delta": -363000.0,
     "to_date": "2026-12-10"
    },
    {
@@ -49,6 +71,17 @@
     "to_date": "2026-12-10"
    },
    {
+    "code": "2059",
+    "etfs": [
+     "00416A",
+     "00985A"
+    ],
+    "from_date": "2026-12-09",
+    "name": "川湖",
+    "shares_delta": 15000,
+    "to_date": "2026-12-10"
+   },
+   {
     "code": "2345",
     "etfs": [
      "00407A",
@@ -58,6 +91,17 @@
     "from_date": "2026-12-09",
     "name": "智邦",
     "shares_delta": 70000,
+    "to_date": "2026-12-10"
+   },
+   {
+    "code": "3036",
+    "etfs": [
+     "00403A",
+     "00985A"
+    ],
+    "from_date": "2026-12-09",
+    "name": "文曄",
+    "shares_delta": 1612000,
     "to_date": "2026-12-10"
    },
    {
@@ -148,18 +192,19 @@
    "2485",
    "3441",
    "3529",
-   "3653",
-   "3691",
    "4577",
+   "5490",
    "6213",
+   "6245",
    "6272",
+   "6590",
    "6690",
+   "6865",
    "6870",
    "6908",
    "7717",
    "8466",
-   "8996",
-   "9103"
+   "8996"
   ],
   "notes": {
    "1503": "https://nctuwanglin.github.io/stock-research-notes/1503-shihlin-electric.html",
@@ -1024,12 +1069,12 @@
    ],
    "issuer": "摩根",
    "name": "主動摩根台灣鑫收",
-   "nav": 11.05,
+   "nav": 11.2,
    "nav_date": "2026-12-10",
    "premium_note": null,
-   "premium_pct": 1.63,
+   "premium_pct": 0.27,
    "quote_date": "2026-12-10",
-   "scale": 4226547212.0,
+   "scale": 4281876992.0,
    "status": "ok"
   },
   "00403A": {
@@ -3602,15 +3647,15 @@
      "weight": 1.11
     },
     {
-     "code": "6526",
-     "name": "達發",
-     "shares": 18000,
-     "weight": 1.09
-    },
-    {
      "code": "2382",
      "name": "廣達",
      "shares": 49000,
+     "weight": 1.09
+    },
+    {
+     "code": "6526",
+     "name": "達發",
+     "shares": 18000,
      "weight": 1.09
     },
     {
@@ -3626,15 +3671,15 @@
      "weight": 0.96
     },
     {
-     "code": "6274",
-     "name": "台燿",
-     "shares": 15000,
-     "weight": 0.83
-    },
-    {
      "code": "2301",
      "name": "光寶科",
      "shares": 47000,
+     "weight": 0.83
+    },
+    {
+     "code": "6274",
+     "name": "台燿",
+     "shares": 15000,
      "weight": 0.83
     },
     {
@@ -3686,15 +3731,15 @@
      "weight": 0.4
     },
     {
-     "code": "6510",
-     "name": "精測",
-     "shares": 2000,
-     "weight": 0.39
-    },
-    {
      "code": "1476",
      "name": "儒鴻",
      "shares": 12000,
+     "weight": 0.39
+    },
+    {
+     "code": "6510",
+     "name": "精測",
+     "shares": 2000,
      "weight": 0.39
     },
     {
@@ -4980,7 +5025,7 @@
   },
   "00980A": {
    "close": 17.87,
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-10",
    "events": [],
    "holders": 77026.0,
    "holdings": [
@@ -4988,157 +5033,163 @@
      "code": "2330",
      "name": "台灣積體電路製造",
      "shares": 753000,
-     "weight": 10.41
+     "weight": 10.25
     },
     {
      "code": "2454",
      "name": "聯發科技",
      "shares": 265000,
-     "weight": 6.23
+     "weight": 6.48
     },
     {
      "code": "2383",
      "name": "台光電子材料",
      "shares": 233000,
-     "weight": 5.95
+     "weight": 5.96
     },
     {
      "code": "1303",
      "name": "南亞塑膠工業",
      "shares": 2900000,
-     "weight": 4.52
+     "weight": 4.62
     },
     {
      "code": "2059",
      "name": "川湖科技",
      "shares": 84000,
-     "weight": 3.5
+     "weight": 3.53
     },
     {
      "code": "6213",
      "name": "聯茂電子",
      "shares": 969000,
-     "weight": 3.31
-    },
-    {
-     "code": "3037",
-     "name": "欣興電子",
-     "shares": 725000,
-     "weight": 3.17
-    },
-    {
-     "code": "2317",
-     "name": "鴻海精密工業",
-     "shares": 2108000,
-     "weight": 2.96
+     "weight": 3.21
     },
     {
      "code": "3653",
      "name": "健策精密工業",
      "shares": 96000,
+     "weight": 3.16
+    },
+    {
+     "code": "3037",
+     "name": "欣興電子",
+     "shares": 725000,
+     "weight": 3.14
+    },
+    {
+     "code": "2317",
+     "name": "鴻海精密工業",
+     "shares": 2108000,
      "weight": 2.9
     },
     {
      "code": "2308",
      "name": "台達電子工業",
      "shares": 404000,
-     "weight": 2.74
-    },
-    {
-     "code": "3044",
-     "name": "健鼎科技",
-     "shares": 785000,
-     "weight": 2.73
+     "weight": 2.72
     },
     {
      "code": "3711",
      "name": "日月光投資控股",
      "shares": 771000,
-     "weight": 2.65
+     "weight": 2.66
+    },
+    {
+     "code": "3044",
+     "name": "健鼎科技",
+     "shares": 785000,
+     "weight": 2.62
     },
     {
      "code": "3017",
      "name": "奇鋐科技",
      "shares": 157000,
-     "weight": 2.61
+     "weight": 2.57
     },
     {
      "code": "3443",
      "name": "創意電子",
      "shares": 59000,
-     "weight": 2.58
+     "weight": 2.5
     },
     {
      "code": "2408",
      "name": "南亞科技",
      "shares": 1028000,
-     "weight": 2.11
+     "weight": 2.15
     },
     {
      "code": "2368",
      "name": "金像電子（股）公司",
      "shares": 431000,
-     "weight": 2.09
+     "weight": 2.0
     },
     {
      "code": "3008",
      "name": "大立光電",
      "shares": 69000,
-     "weight": 1.93
+     "weight": 1.9
     },
     {
      "code": "3081",
      "name": "聯亞光電工業",
      "shares": 163600,
-     "weight": 1.81
+     "weight": 1.78
     },
     {
      "code": "3231",
      "name": "緯創資通",
      "shares": 1763000,
-     "weight": 1.79
-    },
-    {
-     "code": "2891",
-     "name": "中國信託金融控股",
-     "shares": 4151000,
-     "weight": 1.64
+     "weight": 1.78
     },
     {
      "code": "5274",
      "name": "信驊科技",
      "shares": 21300,
-     "weight": 1.59
+     "weight": 1.64
     },
     {
-     "code": "2344",
-     "name": "華邦電子",
-     "shares": 2057000,
-     "weight": 1.46
+     "code": "2891",
+     "name": "中國信託金融控股",
+     "shares": 4151000,
+     "weight": 1.61
     },
     {
      "code": "7769",
      "name": "鴻勁精密",
      "shares": 75000,
-     "weight": 1.46
+     "weight": 1.48
+    },
+    {
+     "code": "2344",
+     "name": "華邦電子",
+     "shares": 2057000,
+     "weight": 1.45
+    },
+    {
+     "code": "6223",
+     "name": "旺矽科技",
+     "shares": 49000,
+     "weight": 1.4
     },
     {
      "code": "2382",
      "name": "廣達電腦",
      "shares": 791000,
-     "weight": 1.39
+     "weight": 1.37
     },
     {
      "code": "6274",
      "name": "台燿科技",
      "shares": 314000,
-     "weight": 1.33
+     "weight": 1.34
     },
     {
      "code": "2884",
      "name": "玉山金融控股",
      "shares": 5156622,
-     "weight": 1.31
+     "weight": 1.32
     },
     {
      "code": "2303",
@@ -5150,73 +5201,67 @@
      "code": "3189",
      "name": "景碩科技",
      "shares": 410000,
-     "weight": 1.29
-    },
-    {
-     "code": "6223",
-     "name": "旺矽科技",
-     "shares": 49000,
-     "weight": 1.28
+     "weight": 1.26
     },
     {
      "code": "2376",
      "name": "技嘉科技",
      "shares": 739000,
-     "weight": 1.19
+     "weight": 1.12
     },
     {
      "code": "2345",
      "name": "智邦科技",
      "shares": 100000,
-     "weight": 1.08
+     "weight": 1.09
     },
     {
      "code": "8046",
      "name": "南亞電路板",
      "shares": 251000,
-     "weight": 1.06
-    },
-    {
-     "code": "3026",
-     "name": "禾伸堂企業",
-     "shares": 381000,
-     "weight": 0.95
+     "weight": 0.99
     },
     {
      "code": "3036",
      "name": "文曄科技",
      "shares": 906000,
-     "weight": 0.95
+     "weight": 0.98
     },
     {
-     "code": "2360",
-     "name": "致茂電子",
-     "shares": 110000,
-     "weight": 0.81
+     "code": "3026",
+     "name": "禾伸堂企業",
+     "shares": 381000,
+     "weight": 0.96
     },
     {
      "code": "3529",
      "name": "力旺電子",
      "shares": 39000,
-     "weight": 0.79
+     "weight": 0.81
     },
     {
-     "code": "6669",
-     "name": "緯穎科技服務",
-     "shares": 80105,
-     "weight": 0.78
+     "code": "2360",
+     "name": "致茂電子",
+     "shares": 110000,
+     "weight": 0.79
     },
     {
      "code": "2327",
      "name": "國巨",
      "shares": 320000,
-     "weight": 0.74
+     "weight": 0.76
+    },
+    {
+     "code": "6669",
+     "name": "緯穎科技服務",
+     "shares": 80105,
+     "weight": 0.76
     },
     {
      "code": "6515",
      "name": "穎崴科技",
      "shares": 33000,
-     "weight": 0.73
+     "weight": 0.75
     },
     {
      "code": "8299",
@@ -5225,56 +5270,56 @@
      "weight": 0.71
     },
     {
-     "code": "3665",
-     "name": "貿聯控股（BizLink Holding In",
-     "shares": 70336,
-     "weight": 0.66
-    },
-    {
      "code": "3264",
      "name": "欣銓科技",
      "shares": 650000,
+     "weight": 0.67
+    },
+    {
+     "code": "3665",
+     "name": "貿聯控股（BizLink Holding In",
+     "shares": 70336,
      "weight": 0.65
     },
     {
      "code": "3293",
      "name": "鈊象電子",
      "shares": 110000,
-     "weight": 0.59
-    },
-    {
-     "code": "6805",
-     "name": "富世達",
-     "shares": 54000,
-     "weight": 0.55
+     "weight": 0.58
     },
     {
      "code": "7751",
      "name": "竑騰科技",
      "shares": 91000,
-     "weight": 0.53
+     "weight": 0.55
+    },
+    {
+     "code": "6805",
+     "name": "富世達",
+     "shares": 54000,
+     "weight": 0.54
     },
     {
      "code": "8996",
      "name": "高力熱處理工業",
      "shares": 58000,
-     "weight": 0.46
+     "weight": 0.48
     },
     {
      "code": "5904",
      "name": "寶雅國際",
      "shares": 209500,
-     "weight": 0.09
+     "weight": 0.1
     }
    ],
    "issuer": "野村",
    "name": "主動野村臺灣優選",
-   "nav": 17.69,
-   "nav_date": "2026-12-09",
-   "premium_note": "NAV 2026-12-09 與收盤價 2026-12-10 非同日,不計折溢價",
-   "premium_pct": null,
+   "nav": 17.89,
+   "nav_date": "2026-12-10",
+   "premium_note": null,
+   "premium_pct": -0.11,
    "quote_date": "2026-12-10",
-   "scale": 15334139379.0,
+   "scale": 15507925965.0,
    "status": "ok"
   },
   "00981A": {
@@ -6010,7 +6055,7 @@
   },
   "00984A": {
    "close": 12.3,
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-10",
    "events": [],
    "holders": 69883.0,
    "holdings": [
@@ -6018,37 +6063,37 @@
      "code": "3443",
      "name": "創意電子",
      "shares": 50000,
-     "weight": 3.81
+     "weight": 3.68
     },
     {
      "code": "2454",
      "name": "聯發科",
      "shares": 82000,
-     "weight": 3.37
-    },
-    {
-     "code": "2603",
-     "name": "長榮海運",
-     "shares": 1026000,
-     "weight": 3.08
+     "weight": 3.49
     },
     {
      "code": "1303",
      "name": "南亞",
      "shares": 1088000,
-     "weight": 2.96
+     "weight": 3.01
+    },
+    {
+     "code": "2603",
+     "name": "長榮海運",
+     "shares": 1026000,
+     "weight": 2.99
     },
     {
      "code": "6505",
      "name": "台塑石化",
      "shares": 3051000,
-     "weight": 2.83
+     "weight": 2.86
     },
     {
      "code": "2330",
      "name": "台積電",
      "shares": 115000,
-     "weight": 2.78
+     "weight": 2.72
     },
     {
      "code": "2618",
@@ -6060,91 +6105,91 @@
      "code": "3711",
      "name": "日月光投控",
      "shares": 442000,
-     "weight": 2.65
+     "weight": 2.66
     },
     {
      "code": "9933",
      "name": "中鼎",
      "shares": 3566000,
-     "weight": 2.46
+     "weight": 2.5
     },
     {
      "code": "1326",
      "name": "台化",
      "shares": 3116000,
-     "weight": 2.2
+     "weight": 2.19
     },
     {
      "code": "1560",
      "name": "中砂",
      "shares": 272000,
-     "weight": 2.17
-    },
-    {
-     "code": "3044",
-     "name": "健鼎科技",
-     "shares": 291000,
-     "weight": 1.77
-    },
-    {
-     "code": "8415",
-     "name": "大國鋼",
-     "shares": 3060000,
-     "weight": 1.75
-    },
-    {
-     "code": "6271",
-     "name": "同欣電子",
-     "shares": 724000,
-     "weight": 1.68
+     "weight": 2.14
     },
     {
      "code": "3653",
      "name": "健策",
      "shares": 31000,
-     "weight": 1.64
+     "weight": 1.77
+    },
+    {
+     "code": "6271",
+     "name": "同欣電子",
+     "shares": 724000,
+     "weight": 1.76
+    },
+    {
+     "code": "8415",
+     "name": "大國鋼",
+     "shares": 3060000,
+     "weight": 1.74
     },
     {
      "code": "1802",
      "name": "台玻",
      "shares": 2389000,
-     "weight": 1.6
+     "weight": 1.73
+    },
+    {
+     "code": "3044",
+     "name": "健鼎科技",
+     "shares": 291000,
+     "weight": 1.69
     },
     {
      "code": "2006",
      "name": "東和鋼鐵",
      "shares": 1638000,
-     "weight": 1.6
+     "weight": 1.66
     },
     {
      "code": "2609",
      "name": "陽明",
      "shares": 2403000,
-     "weight": 1.59
-    },
-    {
-     "code": "6672",
-     "name": "騰輝電子-KY",
-     "shares": 349000,
      "weight": 1.54
     },
     {
      "code": "3293",
      "name": "鈊象",
      "shares": 164000,
-     "weight": 1.53
-    },
-    {
-     "code": "3017",
-     "name": "奇鋐",
-     "shares": 52000,
-     "weight": 1.51
+     "weight": 1.5
     },
     {
      "code": "6446",
      "name": "藥華醫藥",
      "shares": 100424,
-     "weight": 1.46
+     "weight": 1.49
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "shares": 52000,
+     "weight": 1.48
+    },
+    {
+     "code": "6672",
+     "name": "騰輝電子-KY",
+     "shares": 349000,
+     "weight": 1.47
     },
     {
      "code": "2412",
@@ -6153,52 +6198,58 @@
      "weight": 1.39
     },
     {
+     "code": "6670",
+     "name": "復盛應用",
+     "shares": 436000,
+     "weight": 1.37
+    },
+    {
      "code": "2882",
      "name": "國泰金",
      "shares": 1261000,
      "weight": 1.35
     },
     {
-     "code": "6670",
-     "name": "復盛應用",
-     "shares": 436000,
-     "weight": 1.35
-    },
-    {
      "code": "2881",
      "name": "富邦金控",
      "shares": 954000,
-     "weight": 1.34
+     "weight": 1.32
     },
     {
      "code": "2885",
      "name": "元大金",
      "shares": 1811880,
-     "weight": 1.27
+     "weight": 1.26
     },
     {
      "code": "2891",
      "name": "中信金",
      "shares": 1816000,
-     "weight": 1.25
-    },
-    {
-     "code": "2383",
-     "name": "台光電子",
-     "shares": 25000,
-     "weight": 1.12
+     "weight": 1.23
     },
     {
      "code": "2404",
      "name": "漢唐",
      "shares": 105000,
-     "weight": 1.12
+     "weight": 1.14
+    },
+    {
+     "code": "2383",
+     "name": "台光電子",
+     "shares": 25000,
+     "weight": 1.11
     },
     {
      "code": "4576",
      "name": "大銀微系統",
      "shares": 383000,
-     "weight": 1.02
+     "weight": 1.1
+    },
+    {
+     "code": "2464",
+     "name": "盟立",
+     "shares": 506000,
+     "weight": 1.05
     },
     {
      "code": "6957",
@@ -6207,58 +6258,52 @@
      "weight": 1.02
     },
     {
-     "code": "8099",
-     "name": "大世科",
-     "shares": 449000,
-     "weight": 1.01
-    },
-    {
-     "code": "2464",
-     "name": "盟立",
-     "shares": 506000,
-     "weight": 0.99
-    },
-    {
      "code": "3105",
      "name": "穩懋",
      "shares": 152000,
-     "weight": 0.97
+     "weight": 0.96
     },
     {
-     "code": "2317",
-     "name": "鴻海",
-     "shares": 374000,
-     "weight": 0.92
-    },
-    {
-     "code": "6782",
-     "name": "視陽",
-     "shares": 236000,
-     "weight": 0.91
+     "code": "8099",
+     "name": "大世科",
+     "shares": 449000,
+     "weight": 0.96
     },
     {
      "code": "2597",
      "name": "潤弘精密",
      "shares": 390000,
+     "weight": 0.91
+    },
+    {
+     "code": "6782",
+     "name": "視陽",
+     "shares": 236000,
+     "weight": 0.9
+    },
+    {
+     "code": "1409",
+     "name": "新纖",
+     "shares": 3554000,
      "weight": 0.89
     },
     {
-     "code": "6691",
-     "name": "洋基工程",
-     "shares": 135000,
-     "weight": 0.88
+     "code": "2317",
+     "name": "鴻海",
+     "shares": 374000,
+     "weight": 0.89
     },
     {
      "code": "8021",
      "name": "尖點",
      "shares": 293000,
-     "weight": 0.88
+     "weight": 0.87
     },
     {
-     "code": "2466",
-     "name": "冠西",
-     "shares": 186000,
-     "weight": 0.87
+     "code": "6691",
+     "name": "洋基工程",
+     "shares": 135000,
+     "weight": 0.86
     },
     {
      "code": "6214",
@@ -6267,16 +6312,22 @@
      "weight": 0.85
     },
     {
-     "code": "1409",
-     "name": "新纖",
-     "shares": 3554000,
+     "code": "6223",
+     "name": "旺矽",
+     "shares": 17000,
      "weight": 0.84
     },
     {
-     "code": "2357",
-     "name": "華碩",
-     "shares": 96000,
-     "weight": 0.84
+     "code": "1709",
+     "name": "和益",
+     "shares": 1864000,
+     "weight": 0.83
+    },
+    {
+     "code": "2313",
+     "name": "華通",
+     "shares": 328000,
+     "weight": 0.83
     },
     {
      "code": "2355",
@@ -6285,45 +6336,27 @@
      "weight": 0.83
     },
     {
-     "code": "1709",
-     "name": "和益",
-     "shares": 1864000,
-     "weight": 0.82
+     "code": "2357",
+     "name": "華碩",
+     "shares": 96000,
+     "weight": 0.83
     },
     {
-     "code": "2377",
-     "name": "微星",
-     "shares": 570000,
-     "weight": 0.82
-    },
-    {
-     "code": "3149",
-     "name": "正達國際",
-     "shares": 1234000,
-     "weight": 0.81
-    },
-    {
-     "code": "2313",
-     "name": "華通",
-     "shares": 328000,
-     "weight": 0.8
+     "code": "2466",
+     "name": "冠西",
+     "shares": 186000,
+     "weight": 0.83
     },
     {
      "code": "2408",
      "name": "南亞科",
      "shares": 223000,
-     "weight": 0.8
+     "weight": 0.81
     },
     {
-     "code": "2409",
-     "name": "友達",
-     "shares": 2926000,
-     "weight": 0.8
-    },
-    {
-     "code": "3231",
-     "name": "緯創",
-     "shares": 449000,
+     "code": "2377",
+     "name": "微星",
+     "shares": 570000,
      "weight": 0.8
     },
     {
@@ -6339,40 +6372,52 @@
      "weight": 0.8
     },
     {
-     "code": "7711",
-     "name": "永擎",
-     "shares": 178000,
+     "code": "2409",
+     "name": "友達",
+     "shares": 2926000,
      "weight": 0.79
     },
     {
-     "code": "2368",
-     "name": "金像電子",
-     "shares": 92000,
-     "weight": 0.78
+     "code": "3149",
+     "name": "正達國際",
+     "shares": 1234000,
+     "weight": 0.79
+    },
+    {
+     "code": "3231",
+     "name": "緯創",
+     "shares": 449000,
+     "weight": 0.79
+    },
+    {
+     "code": "7711",
+     "name": "永擎",
+     "shares": 178000,
+     "weight": 0.77
     },
     {
      "code": "3189",
      "name": "景碩科技",
      "shares": 141000,
-     "weight": 0.78
+     "weight": 0.75
     },
     {
-     "code": "6223",
-     "name": "旺矽",
-     "shares": 17000,
-     "weight": 0.78
+     "code": "2368",
+     "name": "金像電子",
+     "shares": 92000,
+     "weight": 0.74
     },
     {
      "code": "3167",
      "name": "大量",
      "shares": 107000,
-     "weight": 0.75
+     "weight": 0.74
     },
     {
      "code": "3374",
      "name": "精材",
      "shares": 202000,
-     "weight": 0.73
+     "weight": 0.74
     },
     {
      "code": "3406",
@@ -6381,33 +6426,39 @@
      "weight": 0.72
     },
     {
+     "code": "8996",
+     "name": "高力",
+     "shares": 49000,
+     "weight": 0.71
+    },
+    {
      "code": "6526",
      "name": "達發",
      "shares": 84000,
-     "weight": 0.7
+     "weight": 0.69
     },
     {
      "code": "1476",
      "name": "儒鴻",
      "shares": 155000,
-     "weight": 0.69
+     "weight": 0.68
+    },
+    {
+     "code": "2892",
+     "name": "第一金",
+     "shares": 1649000,
+     "weight": 0.67
     },
     {
      "code": "3045",
      "name": "台灣大",
      "shares": 473000,
-     "weight": 0.69
+     "weight": 0.67
     },
     {
-     "code": "8996",
-     "name": "高力",
-     "shares": 49000,
-     "weight": 0.68
-    },
-    {
-     "code": "4904",
-     "name": "遠傳",
-     "shares": 558000,
+     "code": "8464",
+     "name": "億豐工業",
+     "shares": 163000,
      "weight": 0.67
     },
     {
@@ -6423,28 +6474,10 @@
      "weight": 0.66
     },
     {
-     "code": "2892",
-     "name": "第一金",
-     "shares": 1649000,
+     "code": "4904",
+     "name": "遠傳",
+     "shares": 558000,
      "weight": 0.66
-    },
-    {
-     "code": "8464",
-     "name": "億豐工業",
-     "shares": 163000,
-     "weight": 0.66
-    },
-    {
-     "code": "2379",
-     "name": "瑞昱",
-     "shares": 80000,
-     "weight": 0.65
-    },
-    {
-     "code": "5876",
-     "name": "上海商銀",
-     "shares": 1108000,
-     "weight": 0.65
     },
     {
      "code": "2886",
@@ -6453,10 +6486,22 @@
      "weight": 0.64
     },
     {
-     "code": "2880",
-     "name": "華南金控",
-     "shares": 1302000,
-     "weight": 0.63
+     "code": "5876",
+     "name": "上海商銀",
+     "shares": 1108000,
+     "weight": 0.64
+    },
+    {
+     "code": "2379",
+     "name": "瑞昱",
+     "shares": 80000,
+     "weight": 0.62
+    },
+    {
+     "code": "2207",
+     "name": "和泰",
+     "shares": 103000,
+     "weight": 0.61
     },
     {
      "code": "2637",
@@ -6465,28 +6510,28 @@
      "weight": 0.61
     },
     {
-     "code": "2207",
-     "name": "和泰",
-     "shares": 103000,
-     "weight": 0.6
-    },
-    {
-     "code": "4958",
-     "name": "臻鼎-KY",
-     "shares": 135000,
-     "weight": 0.55
+     "code": "2880",
+     "name": "華南金控",
+     "shares": 1302000,
+     "weight": 0.61
     },
     {
      "code": "3665",
      "name": "貿聯-KY",
      "shares": 33000,
-     "weight": 0.54
+     "weight": 0.53
+    },
+    {
+     "code": "4958",
+     "name": "臻鼎-KY",
+     "shares": 135000,
+     "weight": 0.52
     },
     {
      "code": "9917",
      "name": "中保",
      "shares": 413000,
-     "weight": 0.5
+     "weight": 0.49
     },
     {
      "code": "2345",
@@ -6510,13 +6555,13 @@
      "code": "3264",
      "name": "欣銓",
      "shares": 145000,
-     "weight": 0.25
+     "weight": 0.26
     },
     {
      "code": "3008",
      "name": "大立光電",
      "shares": 4000,
-     "weight": 0.2
+     "weight": 0.19
     },
     {
      "code": "3037",
@@ -6539,139 +6584,430 @@
    ],
    "issuer": "安聯",
    "name": "主動安聯台灣高息",
-   "nav": 12.09,
-   "nav_date": "2026-12-09",
-   "premium_note": "NAV 2026-12-09 與收盤價 2026-12-10 非同日,不計折溢價",
-   "premium_pct": null,
+   "nav": 12.28,
+   "nav_date": "2026-12-10",
+   "premium_note": null,
+   "premium_pct": 0.16,
    "quote_date": "2026-12-10",
-   "scale": 8774780109.0,
+   "scale": 8916625232.0,
    "status": "ok"
   },
   "00985A": {
    "close": 17.12,
-   "data_date": "2026-12-09",
-   "events": [],
+   "data_date": "2026-12-10",
+   "events": [
+    {
+     "adjusted_shares_delta": 1012000,
+     "code": "3036",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "文曄科技",
+     "prev_shares": 4791000,
+     "prev_weight": 3.08,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 5803000,
+     "shares_delta": 1012000,
+     "shares_delta_pct": 21.12,
+     "to_date": "2026-12-10",
+     "type": "INCREASE",
+     "weight": 3.87,
+     "weight_delta": 0.79
+    },
+    {
+     "adjusted_shares_delta": 13000,
+     "code": "2059",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "川湖科技",
+     "prev_shares": 103000,
+     "prev_weight": 2.65,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 116000,
+     "shares_delta": 13000,
+     "shares_delta_pct": 12.62,
+     "to_date": "2026-12-10",
+     "type": "INCREASE",
+     "weight": 3.01,
+     "weight_delta": 0.36
+    },
+    {
+     "adjusted_shares_delta": -1735000,
+     "code": "2303",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "聯華電子",
+     "prev_shares": 10318000,
+     "prev_weight": 3.59,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 8583000,
+     "shares_delta": -1735000,
+     "shares_delta_pct": -16.82,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 3.01,
+     "weight_delta": -0.58
+    },
+    {
+     "adjusted_shares_delta": -57000,
+     "code": "6442",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "光紅建聖",
+     "prev_shares": 749000,
+     "prev_weight": 3.01,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 692000,
+     "shares_delta": -57000,
+     "shares_delta_pct": -7.61,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 2.75,
+     "weight_delta": -0.26
+    },
+    {
+     "adjusted_shares_delta": -49000,
+     "code": "2345",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "智邦科技",
+     "prev_shares": 441000,
+     "prev_weight": 2.95,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 392000,
+     "shares_delta": -49000,
+     "shares_delta_pct": -11.11,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 2.63,
+     "weight_delta": -0.32
+    },
+    {
+     "adjusted_shares_delta": -168000,
+     "code": "2327",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "國巨",
+     "prev_shares": 1834000,
+     "prev_weight": 2.63,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 1666000,
+     "shares_delta": -168000,
+     "shares_delta_pct": -9.16,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 2.44,
+     "weight_delta": -0.19
+    },
+    {
+     "adjusted_shares_delta": -123000,
+     "code": "6488",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "環球晶圓",
+     "prev_shares": 1135000,
+     "prev_weight": 2.42,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 1012000,
+     "shares_delta": -123000,
+     "shares_delta_pct": -10.84,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 2.21,
+     "weight_delta": -0.21
+    },
+    {
+     "adjusted_shares_delta": 87000,
+     "code": "3665",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "貿聯控股（BizLink Holding In",
+     "prev_shares": 267000,
+     "prev_weight": 1.55,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 354000,
+     "shares_delta": 87000,
+     "shares_delta_pct": 32.58,
+     "to_date": "2026-12-10",
+     "type": "INCREASE",
+     "weight": 2.02,
+     "weight_delta": 0.47
+    },
+    {
+     "adjusted_shares_delta": -126000,
+     "code": "3081",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "聯亞光電工業",
+     "prev_shares": 417000,
+     "prev_weight": 2.84,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 291000,
+     "shares_delta": -126000,
+     "shares_delta_pct": -30.22,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 1.96,
+     "weight_delta": -0.88
+    },
+    {
+     "adjusted_shares_delta": 5076000,
+     "code": "3702",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "大聯大控股",
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 5076000,
+     "shares_delta": 5076000,
+     "to_date": "2026-12-10",
+     "type": "ADD",
+     "weight": 1.64
+    },
+    {
+     "adjusted_shares_delta": 701000,
+     "code": "2344",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "華邦電子",
+     "prev_shares": 2709000,
+     "prev_weight": 1.19,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 3410000,
+     "shares_delta": 701000,
+     "shares_delta_pct": 25.88,
+     "to_date": "2026-12-10",
+     "type": "INCREASE",
+     "weight": 1.48,
+     "weight_delta": 0.29
+    },
+    {
+     "adjusted_shares_delta": 4142000,
+     "code": "1802",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "台灣玻璃工業",
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 4142000,
+     "shares_delta": 4142000,
+     "to_date": "2026-12-10",
+     "type": "ADD",
+     "weight": 1.07
+    },
+    {
+     "adjusted_shares_delta": -1534000,
+     "code": "2609",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "陽明海運",
+     "prev_shares": 5889000,
+     "prev_weight": 1.37,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 4355000,
+     "shares_delta": -1534000,
+     "shares_delta_pct": -26.05,
+     "to_date": "2026-12-10",
+     "type": "DECREASE",
+     "weight": 0.99,
+     "weight_delta": -0.38
+    },
+    {
+     "adjusted_shares_delta": -2177000.0,
+     "code": "1504",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "東元電機",
+     "prev_shares": 2177000,
+     "prev_weight": 0.51,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares_delta": -2177000,
+     "to_date": "2026-12-10",
+     "type": "REMOVE"
+    },
+    {
+     "adjusted_shares_delta": -403000.0,
+     "code": "1301",
+     "common_holdings_count": 48,
+     "daily_comparable": true,
+     "from_date": "2026-12-09",
+     "method": "median-v1",
+     "name": "台灣塑膠工業",
+     "prev_shares": 403000,
+     "prev_weight": 0.1,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares_delta": -403000,
+     "to_date": "2026-12-10",
+     "type": "REMOVE"
+    }
+   ],
    "holders": 158711.0,
    "holdings": [
     {
      "code": "2330",
      "name": "台灣積體電路製造",
      "shares": 1432000,
-     "weight": 12.22
+     "weight": 12.03
+    },
+    {
+     "code": "3036",
+     "name": "文曄科技",
+     "shares": 5803000,
+     "weight": 3.87
     },
     {
      "code": "2383",
      "name": "台光電子材料",
      "shares": 236000,
-     "weight": 3.72
-    },
-    {
-     "code": "2303",
-     "name": "聯華電子",
-     "shares": 10318000,
-     "weight": 3.59
+     "weight": 3.73
     },
     {
      "code": "3711",
      "name": "日月光投資控股",
      "shares": 1659000,
-     "weight": 3.52
+     "weight": 3.54
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "shares": 1180000,
-     "weight": 3.18
+     "weight": 3.15
     },
     {
-     "code": "3036",
-     "name": "文曄科技",
-     "shares": 4791000,
-     "weight": 3.08
+     "code": "2059",
+     "name": "川湖科技",
+     "shares": 116000,
+     "weight": 3.01
     },
     {
-     "code": "6442",
-     "name": "光紅建聖",
-     "shares": 749000,
+     "code": "2303",
+     "name": "聯華電子",
+     "shares": 8583000,
      "weight": 3.01
     },
     {
      "code": "6531",
      "name": "愛普科技",
      "shares": 1509000,
-     "weight": 2.95
-    },
-    {
-     "code": "2345",
-     "name": "智邦科技",
-     "shares": 441000,
-     "weight": 2.95
-    },
-    {
-     "code": "3081",
-     "name": "聯亞光電工業",
-     "shares": 417000,
-     "weight": 2.84
+     "weight": 2.92
     },
     {
      "code": "6669",
      "name": "緯穎科技服務",
      "shares": 474036,
-     "weight": 2.83
+     "weight": 2.79
     },
     {
-     "code": "2059",
-     "name": "川湖科技",
-     "shares": 103000,
-     "weight": 2.65
+     "code": "6442",
+     "name": "光紅建聖",
+     "shares": 692000,
+     "weight": 2.75
     },
     {
-     "code": "2327",
-     "name": "國巨",
-     "shares": 1834000,
+     "code": "2345",
+     "name": "智邦科技",
+     "shares": 392000,
      "weight": 2.63
-    },
-    {
-     "code": "6488",
-     "name": "環球晶圓",
-     "shares": 1135000,
-     "weight": 2.42
     },
     {
      "code": "3653",
      "name": "健策精密工業",
      "shares": 124000,
-     "weight": 2.32
+     "weight": 2.52
+    },
+    {
+     "code": "2327",
+     "name": "國巨",
+     "shares": 1666000,
+     "weight": 2.44
     },
     {
      "code": "7769",
      "name": "鴻勁精密",
      "shares": 191000,
-     "weight": 2.3
+     "weight": 2.32
     },
     {
-     "code": "2376",
-     "name": "技嘉科技",
-     "shares": 2039000,
-     "weight": 2.03
+     "code": "6488",
+     "name": "環球晶圓",
+     "shares": 1012000,
+     "weight": 2.21
     },
     {
-     "code": "2368",
-     "name": "金像電子（股）公司",
-     "shares": 643000,
-     "weight": 1.92
+     "code": "3665",
+     "name": "貿聯控股（BizLink Holding In",
+     "shares": 354000,
+     "weight": 2.02
     },
     {
      "code": "2454",
      "name": "聯發科技",
      "shares": 132000,
-     "weight": 1.91
+     "weight": 2.0
+    },
+    {
+     "code": "3081",
+     "name": "聯亞光電工業",
+     "shares": 291000,
+     "weight": 1.96
+    },
+    {
+     "code": "2376",
+     "name": "技嘉科技",
+     "shares": 2039000,
+     "weight": 1.9
     },
     {
      "code": "3008",
      "name": "大立光電",
      "shares": 110000,
-     "weight": 1.9
+     "weight": 1.87
+    },
+    {
+     "code": "2368",
+     "name": "金像電子（股）公司",
+     "shares": 643000,
+     "weight": 1.84
     },
     {
      "code": "1605",
@@ -6683,67 +7019,61 @@
      "code": "2317",
      "name": "鴻海精密工業",
      "shares": 2047000,
-     "weight": 1.77
+     "weight": 1.74
     },
     {
      "code": "3017",
      "name": "奇鋐科技",
      "shares": 165000,
-     "weight": 1.69
+     "weight": 1.67
     },
     {
-     "code": "3665",
-     "name": "貿聯控股（BizLink Holding In",
-     "shares": 267000,
-     "weight": 1.55
+     "code": "3702",
+     "name": "大聯大控股",
+     "shares": 5076000,
+     "weight": 1.64
     },
     {
      "code": "6285",
      "name": "啟碁科技",
      "shares": 1857000,
-     "weight": 1.48
+     "weight": 1.56
     },
     {
-     "code": "8046",
-     "name": "南亞電路板",
-     "shares": 558000,
-     "weight": 1.46
+     "code": "2344",
+     "name": "華邦電子",
+     "shares": 3410000,
+     "weight": 1.48
     },
     {
      "code": "2308",
      "name": "台達電子工業",
      "shares": 348000,
-     "weight": 1.46
+     "weight": 1.45
     },
     {
      "code": "3189",
      "name": "景碩科技",
      "shares": 724000,
-     "weight": 1.41
+     "weight": 1.37
     },
     {
      "code": "2603",
      "name": "長榮海運",
      "shares": 1321000,
-     "weight": 1.4
+     "weight": 1.37
     },
     {
-     "code": "2609",
-     "name": "陽明海運",
-     "shares": 5889000,
-     "weight": 1.37
+     "code": "8046",
+     "name": "南亞電路板",
+     "shares": 558000,
+     "weight": 1.36
     },
     {
      "code": "2610",
      "name": "中華航空",
      "shares": 15462000,
-     "weight": 1.26
-    },
-    {
-     "code": "2344",
-     "name": "華邦電子",
-     "shares": 2709000,
-     "weight": 1.19
+     "weight": 1.31
     },
     {
      "code": "6526",
@@ -6752,28 +7082,40 @@
      "weight": 1.1
     },
     {
+     "code": "6446",
+     "name": "藥華醫藥",
+     "shares": 206000,
+     "weight": 1.09
+    },
+    {
      "code": "3105",
      "name": "穩懋半導體",
      "shares": 479000,
      "weight": 1.08
     },
     {
-     "code": "6446",
-     "name": "藥華醫藥",
-     "shares": 206000,
-     "weight": 1.06
+     "code": "1802",
+     "name": "台灣玻璃工業",
+     "shares": 4142000,
+     "weight": 1.07
     },
     {
      "code": "7750",
      "name": "新代科技",
      "shares": 199000,
-     "weight": 0.95
+     "weight": 1.03
+    },
+    {
+     "code": "2609",
+     "name": "陽明海運",
+     "shares": 4355000,
+     "weight": 0.99
     },
     {
      "code": "2408",
      "name": "南亞科技",
      "shares": 726000,
-     "weight": 0.92
+     "weight": 0.94
     },
     {
      "code": "1101",
@@ -6785,13 +7127,13 @@
      "code": "8996",
      "name": "高力熱處理工業",
      "shares": 160000,
-     "weight": 0.79
+     "weight": 0.82
     },
     {
      "code": "3661",
      "name": "世芯電子",
      "shares": 44000,
-     "weight": 0.72
+     "weight": 0.73
     },
     {
      "code": "3491",
@@ -6800,16 +7142,10 @@
      "weight": 0.58
     },
     {
-     "code": "1504",
-     "name": "東元電機",
-     "shares": 2177000,
-     "weight": 0.51
-    },
-    {
      "code": "2027",
      "name": "大成不銹鋼工業",
      "shares": 2615000,
-     "weight": 0.49
+     "weight": 0.48
     },
     {
      "code": "3231",
@@ -6821,7 +7157,7 @@
      "code": "1216",
      "name": "統一企業",
      "shares": 1419000,
-     "weight": 0.45
+     "weight": 0.44
     },
     {
      "code": "4904",
@@ -6839,13 +7175,7 @@
      "code": "2377",
      "name": "微星科技",
      "shares": 186000,
-     "weight": 0.1
-    },
-    {
-     "code": "1301",
-     "name": "台灣塑膠工業",
-     "shares": 403000,
-     "weight": 0.1
+     "weight": 0.09
     },
     {
      "code": "1402",
@@ -6856,12 +7186,12 @@
    ],
    "issuer": "野村",
    "name": "主動野村台灣50",
-   "nav": 16.96,
-   "nav_date": "2026-12-09",
-   "premium_note": "NAV 2026-12-09 與收盤價 2026-12-10 非同日,不計折溢價",
-   "premium_pct": null,
+   "nav": 17.13,
+   "nav_date": "2026-12-10",
+   "premium_note": null,
+   "premium_pct": -0.06,
    "quote_date": "2026-12-10",
-   "scale": 24852994776.0,
+   "scale": 25108441412.0,
    "status": "ok"
   },
   "00987A": {
@@ -7752,7 +8082,7 @@
   },
   "00993A": {
    "close": 9.53,
-   "data_date": "2026-12-09",
+   "data_date": "2026-12-10",
    "events": [],
    "holders": 45141.0,
    "holdings": [
@@ -7760,115 +8090,115 @@
      "code": "2330",
      "name": "台積電",
      "shares": 405000,
-     "weight": 11.94
+     "weight": 11.75
     },
     {
      "code": "2383",
      "name": "台光電子",
      "shares": 175000,
-     "weight": 9.53
+     "weight": 9.56
     },
     {
      "code": "3105",
      "name": "穩懋",
      "shares": 799000,
-     "weight": 6.23
+     "weight": 6.21
     },
     {
      "code": "3491",
      "name": "昇達科技",
      "shares": 285000,
-     "weight": 6.14
+     "weight": 6.1
     },
     {
      "code": "3443",
      "name": "創意電子",
      "shares": 48000,
-     "weight": 4.47
+     "weight": 4.34
     },
     {
      "code": "3037",
      "name": "欣興",
      "shares": 463000,
-     "weight": 4.31
-    },
-    {
-     "code": "3189",
-     "name": "景碩科技",
-     "shares": 580000,
-     "weight": 3.9
-    },
-    {
-     "code": "3711",
-     "name": "日月光投控",
-     "shares": 519000,
-     "weight": 3.8
+     "weight": 4.27
     },
     {
      "code": "1303",
      "name": "南亞",
      "shares": 1126000,
-     "weight": 3.74
+     "weight": 3.83
     },
     {
-     "code": "3017",
-     "name": "奇鋐",
-     "shares": 78000,
-     "weight": 2.76
+     "code": "3711",
+     "name": "日月光投控",
+     "shares": 519000,
+     "weight": 3.83
     },
     {
-     "code": "3665",
-     "name": "貿聯-KY",
-     "shares": 137000,
-     "weight": 2.75
-    },
-    {
-     "code": "2408",
-     "name": "南亞科",
-     "shares": 609000,
-     "weight": 2.66
+     "code": "3189",
+     "name": "景碩科技",
+     "shares": 580000,
+     "weight": 3.79
     },
     {
      "code": "6223",
      "name": "旺矽",
      "shares": 47000,
-     "weight": 2.63
+     "weight": 2.86
+    },
+    {
+     "code": "2408",
+     "name": "南亞科",
+     "shares": 609000,
+     "weight": 2.72
+    },
+    {
+     "code": "3017",
+     "name": "奇鋐",
+     "shares": 78000,
+     "weight": 2.72
+    },
+    {
+     "code": "3665",
+     "name": "貿聯-KY",
+     "shares": 137000,
+     "weight": 2.7
     },
     {
      "code": "3653",
      "name": "健策",
      "shares": 38000,
-     "weight": 2.45
+     "weight": 2.67
     },
     {
      "code": "8046",
      "name": "南電",
      "shares": 269000,
-     "weight": 2.43
+     "weight": 2.27
     },
     {
      "code": "2059",
      "name": "川湖",
      "shares": 25000,
-     "weight": 2.22
+     "weight": 2.24
     },
     {
      "code": "2344",
      "name": "華邦電子",
      "shares": 1462000,
-     "weight": 2.22
+     "weight": 2.19
     },
     {
      "code": "2454",
      "name": "聯發科",
      "shares": 39000,
-     "weight": 1.95
+     "weight": 2.04
     },
     {
      "code": "5274",
      "name": "信驊科技",
      "shares": 11600,
-     "weight": 1.84
+     "weight": 1.9
     },
     {
      "code": "8299",
@@ -7877,22 +8207,22 @@
      "weight": 1.44
     },
     {
-     "code": "3081",
-     "name": "聯亞光電",
-     "shares": 53000,
-     "weight": 1.25
-    },
-    {
      "code": "6505",
      "name": "台塑石化",
      "shares": 1073000,
-     "weight": 1.21
+     "weight": 1.24
+    },
+    {
+     "code": "3081",
+     "name": "聯亞光電",
+     "shares": 53000,
+     "weight": 1.23
     },
     {
      "code": "2368",
      "name": "金像電子",
      "shares": 111000,
-     "weight": 1.15
+     "weight": 1.1
     },
     {
      "code": "3406",
@@ -7904,7 +8234,13 @@
      "code": "2395",
      "name": "研華",
      "shares": 90000,
-     "weight": 0.84
+     "weight": 0.83
+    },
+    {
+     "code": "6274",
+     "name": "台燿",
+     "shares": 80000,
+     "weight": 0.73
     },
     {
      "code": "2345",
@@ -7913,40 +8249,34 @@
      "weight": 0.72
     },
     {
-     "code": "6274",
-     "name": "台燿",
-     "shares": 80000,
-     "weight": 0.72
-    },
-    {
      "code": "4958",
      "name": "臻鼎-KY",
      "shares": 141000,
-     "weight": 0.7
+     "weight": 0.67
     },
     {
      "code": "3008",
      "name": "大立光電",
      "shares": 11000,
-     "weight": 0.66
+     "weight": 0.65
     },
     {
      "code": "6805",
      "name": "富世達",
      "shares": 30000,
-     "weight": 0.65
+     "weight": 0.64
     },
     {
      "code": "8996",
      "name": "高力",
      "shares": 33000,
-     "weight": 0.56
+     "weight": 0.59
     },
     {
      "code": "2303",
      "name": "聯電",
      "shares": 460000,
-     "weight": 0.55
+     "weight": 0.56
     },
     {
      "code": "3231",
@@ -7958,37 +8288,37 @@
      "code": "6285",
      "name": "啟碁科技",
      "shares": 168000,
-     "weight": 0.46
+     "weight": 0.49
     },
     {
      "code": "6446",
      "name": "藥華醫藥",
      "shares": 25000,
-     "weight": 0.44
+     "weight": 0.46
     },
     {
      "code": "2885",
      "name": "元大金",
      "shares": 439000,
-     "weight": 0.37
+     "weight": 0.38
     },
     {
      "code": "3702",
      "name": "大聯大",
      "shares": 334000,
-     "weight": 0.36
-    },
-    {
-     "code": "3044",
-     "name": "健鼎科技",
-     "shares": 47000,
-     "weight": 0.35
+     "weight": 0.37
     },
     {
      "code": "2049",
      "name": "上銀科技",
      "shares": 77000,
-     "weight": 0.33
+     "weight": 0.34
+    },
+    {
+     "code": "2455",
+     "name": "全新",
+     "shares": 74000,
+     "weight": 0.34
     },
     {
      "code": "2308",
@@ -7997,9 +8327,15 @@
      "weight": 0.33
     },
     {
-     "code": "2455",
-     "name": "全新",
-     "shares": 74000,
+     "code": "3044",
+     "name": "健鼎科技",
+     "shares": 47000,
+     "weight": 0.33
+    },
+    {
+     "code": "6510",
+     "name": "精測",
+     "shares": 10000,
      "weight": 0.33
     },
     {
@@ -8007,12 +8343,6 @@
      "name": "緯穎",
      "shares": 16000,
      "weight": 0.33
-    },
-    {
-     "code": "6510",
-     "name": "精測",
-     "shares": 10000,
-     "weight": 0.32
     },
     {
      "code": "2883",
@@ -8036,13 +8366,13 @@
      "code": "3036",
      "name": "文曄",
      "shares": 94000,
-     "weight": 0.21
+     "weight": 0.22
     },
     {
      "code": "2603",
      "name": "長榮海運",
      "shares": 46000,
-     "weight": 0.17
+     "weight": 0.16
     },
     {
      "code": "2881",
@@ -8054,17 +8384,17 @@
      "code": "7750",
      "name": "新代",
      "shares": 7000,
-     "weight": 0.12
+     "weight": 0.13
     }
    ],
    "issuer": "安聯",
    "name": "主動安聯台灣",
-   "nav": 9.43,
-   "nav_date": "2026-12-09",
-   "premium_note": "NAV 2026-12-09 與收盤價 2026-12-10 非同日,不計折溢價",
-   "premium_pct": null,
+   "nav": 9.53,
+   "nav_date": "2026-12-10",
+   "premium_note": null,
+   "premium_pct": 0.0,
    "quote_date": "2026-12-10",
-   "scale": 7191710224.0,
+   "scale": 7270156921.0,
    "status": "ok"
   },
   "00994A": {
@@ -8337,15 +8667,15 @@
      "weight": 0.73
     },
     {
-     "code": "2301",
-     "name": "光寶科",
-     "shares": 90000,
-     "weight": 0.69
-    },
-    {
      "code": "6510",
      "name": "精測",
      "shares": 8000,
+     "weight": 0.69
+    },
+    {
+     "code": "2301",
+     "name": "光寶科",
+     "shares": 90000,
      "weight": 0.69
     },
     {
@@ -8379,27 +8709,27 @@
      "weight": 0.45
     },
     {
-     "code": "3264",
-     "name": "欣銓",
-     "shares": 60000,
-     "weight": 0.35
-    },
-    {
      "code": "1476",
      "name": "儒鴻",
      "shares": 25000,
      "weight": 0.35
     },
     {
-     "code": "3167",
-     "name": "大量",
-     "shares": 14000,
-     "weight": 0.32
+     "code": "3264",
+     "name": "欣銓",
+     "shares": 60000,
+     "weight": 0.35
     },
     {
      "code": "6669",
      "name": "緯穎",
      "shares": 6000,
+     "weight": 0.32
+    },
+    {
+     "code": "3167",
+     "name": "大量",
+     "shares": 14000,
      "weight": 0.32
     },
     {
@@ -8915,138 +9245,27 @@
   },
   "00999A": {
    "close": 8.51,
-   "data_date": "2026-12-09",
-   "events": [
-    {
-     "adjusted_shares_delta": -71000,
-     "code": "6669",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "緯穎科技服務",
-     "prev_shares": 189225,
-     "prev_weight": 3.17,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 118225,
-     "shares_delta": -71000,
-     "shares_delta_pct": -37.52,
-     "to_date": "2026-12-09",
-     "type": "DECREASE",
-     "weight": 1.97,
-     "weight_delta": -1.2
-    },
-    {
-     "adjusted_shares_delta": 8000,
-     "code": "3443",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "創意電子",
-     "prev_shares": 11000,
-     "prev_weight": 0.78,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 19000,
-     "shares_delta": 8000,
-     "shares_delta_pct": 72.73,
-     "to_date": "2026-12-09",
-     "type": "INCREASE",
-     "weight": 1.42,
-     "weight_delta": 0.64
-    },
-    {
-     "adjusted_shares_delta": -34000,
-     "code": "3293",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "鈊象電子",
-     "prev_shares": 184000,
-     "prev_weight": 1.67,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 150000,
-     "shares_delta": -34000,
-     "shares_delta_pct": -18.48,
-     "to_date": "2026-12-09",
-     "type": "DECREASE",
-     "weight": 1.37,
-     "weight_delta": -0.3
-    },
-    {
-     "adjusted_shares_delta": 44000,
-     "code": "6781",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "AES Holding Co Ltd",
-     "prev_shares": 53000,
-     "prev_weight": 0.39,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 97000,
-     "shares_delta": 44000,
-     "shares_delta_pct": 83.02,
-     "to_date": "2026-12-09",
-     "type": "INCREASE",
-     "weight": 0.7,
-     "weight_delta": 0.31
-    },
-    {
-     "adjusted_shares_delta": 372000,
-     "code": "9958",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "世紀鋼鐵結構",
-     "prev_shares": 374000,
-     "prev_weight": 0.23,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 746000,
-     "shares_delta": 372000,
-     "shares_delta_pct": 99.47,
-     "to_date": "2026-12-09",
-     "type": "INCREASE",
-     "weight": 0.5,
-     "weight_delta": 0.27
-    },
-    {
-     "adjusted_shares_delta": -95000.0,
-     "code": "6138",
-     "common_holdings_count": 59,
-     "daily_comparable": true,
-     "from_date": "2026-12-08",
-     "method": "median-v1",
-     "name": "茂達電子",
-     "prev_shares": 95000,
-     "prev_weight": 0.2,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -95000,
-     "to_date": "2026-12-09",
-     "type": "REMOVE"
-    }
-   ],
+   "data_date": "2026-12-10",
+   "events": [],
    "holders": 85095.0,
    "holdings": [
     {
      "code": "2330",
      "name": "台灣積體電路製造",
      "shares": 288000,
-     "weight": 6.84
+     "weight": 6.71
     },
     {
      "code": "2454",
      "name": "聯發科技",
      "shares": 111000,
-     "weight": 4.48
+     "weight": 4.65
+    },
+    {
+     "code": "3653",
+     "name": "健策精密工業",
+     "shares": 67000,
+     "weight": 3.77
     },
     {
      "code": "2383",
@@ -9055,40 +9274,34 @@
      "weight": 3.64
     },
     {
-     "code": "3653",
-     "name": "健策精密工業",
-     "shares": 67000,
-     "weight": 3.48
-    },
-    {
      "code": "2059",
      "name": "川湖科技",
      "shares": 45000,
-     "weight": 3.22
+     "weight": 3.24
     },
     {
      "code": "2382",
      "name": "廣達電腦",
      "shares": 1048500,
-     "weight": 3.15
+     "weight": 3.1
     },
     {
      "code": "2603",
      "name": "長榮海運",
      "shares": 921000,
-     "weight": 2.71
+     "weight": 2.64
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "shares": 334000,
-     "weight": 2.51
+     "weight": 2.47
     },
     {
      "code": "1303",
      "name": "南亞塑膠工業",
      "shares": 878000,
-     "weight": 2.35
+     "weight": 2.39
     },
     {
      "code": "2887",
@@ -9100,25 +9313,25 @@
      "code": "2357",
      "name": "華碩電腦",
      "shares": 238000,
-     "weight": 2.04
+     "weight": 2.02
     },
     {
      "code": "3008",
      "name": "大立光電",
      "shares": 42000,
-     "weight": 2.02
+     "weight": 1.98
     },
     {
      "code": "6669",
      "name": "緯穎科技服務",
      "shares": 118225,
-     "weight": 1.97
+     "weight": 1.93
     },
     {
      "code": "3017",
      "name": "奇鋐科技",
      "shares": 67000,
-     "weight": 1.91
+     "weight": 1.87
     },
     {
      "code": "2884",
@@ -9127,22 +9340,22 @@
      "weight": 1.86
     },
     {
-     "code": "2308",
-     "name": "台達電子工業",
-     "shares": 156000,
-     "weight": 1.82
-    },
-    {
      "code": "7769",
      "name": "鴻勁精密",
      "shares": 54000,
-     "weight": 1.81
+     "weight": 1.82
+    },
+    {
+     "code": "2308",
+     "name": "台達電子工業",
+     "shares": 156000,
+     "weight": 1.8
     },
     {
      "code": "3529",
      "name": "力旺電子",
      "shares": 49000,
-     "weight": 1.71
+     "weight": 1.74
     },
     {
      "code": "2885",
@@ -9151,28 +9364,16 @@
      "weight": 1.7
     },
     {
-     "code": "3081",
-     "name": "聯亞光電工業",
-     "shares": 84700,
-     "weight": 1.61
+     "code": "6223",
+     "name": "旺矽科技",
+     "shares": 34000,
+     "weight": 1.66
     },
     {
      "code": "2886",
      "name": "兆豐金融控股",
      "shares": 3133000,
-     "weight": 1.6
-    },
-    {
-     "code": "3044",
-     "name": "健鼎科技",
-     "shares": 267000,
-     "weight": 1.6
-    },
-    {
-     "code": "2368",
-     "name": "金像電子（股）公司",
-     "shares": 192000,
-     "weight": 1.6
+     "weight": 1.61
     },
     {
      "code": "2618",
@@ -9181,46 +9382,46 @@
      "weight": 1.6
     },
     {
-     "code": "6223",
-     "name": "旺矽科技",
-     "shares": 34000,
+     "code": "3081",
+     "name": "聯亞光電工業",
+     "shares": 84700,
+     "weight": 1.58
+    },
+    {
+     "code": "3044",
+     "name": "健鼎科技",
+     "shares": 267000,
      "weight": 1.53
     },
     {
-     "code": "6121",
-     "name": "新普科技",
-     "shares": 463000,
-     "weight": 1.45
-    },
-    {
-     "code": "8069",
-     "name": "元太科技工業",
-     "shares": 955000,
-     "weight": 1.44
+     "code": "2368",
+     "name": "金像電子（股）公司",
+     "shares": 192000,
+     "weight": 1.52
     },
     {
      "code": "2892",
      "name": "第一金融控股",
      "shares": 3651000,
+     "weight": 1.46
+    },
+    {
+     "code": "8069",
+     "name": "元太科技工業",
+     "shares": 955000,
+     "weight": 1.45
+    },
+    {
+     "code": "6121",
+     "name": "新普科技",
+     "shares": 463000,
      "weight": 1.43
     },
     {
      "code": "3443",
      "name": "創意電子",
      "shares": 19000,
-     "weight": 1.42
-    },
-    {
-     "code": "2880",
-     "name": "華南金融控股",
-     "shares": 2936388,
-     "weight": 1.39
-    },
-    {
-     "code": "3293",
-     "name": "鈊象電子",
-     "shares": 150000,
-     "weight": 1.37
+     "weight": 1.38
     },
     {
      "code": "2890",
@@ -9229,22 +9430,28 @@
      "weight": 1.36
     },
     {
+     "code": "3293",
+     "name": "鈊象電子",
+     "shares": 150000,
+     "weight": 1.35
+    },
+    {
+     "code": "2880",
+     "name": "華南金融控股",
+     "shares": 2936388,
+     "weight": 1.34
+    },
+    {
      "code": "3702",
      "name": "大聯大控股",
      "shares": 1389000,
-     "weight": 1.22
-    },
-    {
-     "code": "4904",
-     "name": "遠傳電信",
-     "shares": 1008000,
-     "weight": 1.19
+     "weight": 1.24
     },
     {
      "code": "6515",
      "name": "穎崴科技",
      "shares": 31000,
-     "weight": 1.19
+     "weight": 1.21
     },
     {
      "code": "2345",
@@ -9256,13 +9463,19 @@
      "code": "5274",
      "name": "信驊科技",
      "shares": 9000,
-     "weight": 1.15
+     "weight": 1.18
+    },
+    {
+     "code": "4904",
+     "name": "遠傳電信",
+     "shares": 1008000,
+     "weight": 1.17
     },
     {
      "code": "2451",
      "name": "創見資訊",
      "shares": 454000,
-     "weight": 1.13
+     "weight": 1.16
     },
     {
      "code": "1590",
@@ -9280,19 +9493,19 @@
      "code": "5904",
      "name": "寶雅國際",
      "shares": 1363000,
-     "weight": 1.05
-    },
-    {
-     "code": "2027",
-     "name": "大成不銹鋼工業",
-     "shares": 1813000,
-     "weight": 0.94
+     "weight": 1.06
     },
     {
      "code": "2441",
      "name": "超豐電子",
      "shares": 890000,
-     "weight": 0.94
+     "weight": 0.95
+    },
+    {
+     "code": "2027",
+     "name": "大成不銹鋼工業",
+     "shares": 1813000,
+     "weight": 0.92
     },
     {
      "code": "3706",
@@ -9304,49 +9517,49 @@
      "code": "3264",
      "name": "欣銓科技",
      "shares": 486000,
-     "weight": 0.83
+     "weight": 0.86
     },
     {
      "code": "3090",
      "name": "日電貿",
      "shares": 599000,
-     "weight": 0.77
-    },
-    {
-     "code": "8046",
-     "name": "南亞電路板",
-     "shares": 106000,
-     "weight": 0.77
-    },
-    {
-     "code": "6782",
-     "name": "視陽光學",
-     "shares": 203000,
-     "weight": 0.77
+     "weight": 0.78
     },
     {
      "code": "5434",
      "name": "崇越科技",
      "shares": 160000,
-     "weight": 0.75
+     "weight": 0.76
     },
     {
-     "code": "3665",
-     "name": "貿聯控股（BizLink Holding In",
-     "shares": 46000,
-     "weight": 0.74
-    },
-    {
-     "code": "6805",
-     "name": "富世達",
-     "shares": 42000,
-     "weight": 0.73
+     "code": "6782",
+     "name": "視陽光學",
+     "shares": 203000,
+     "weight": 0.76
     },
     {
      "code": "6257",
      "name": "矽格",
      "shares": 442000,
+     "weight": 0.74
+    },
+    {
+     "code": "3665",
+     "name": "貿聯控股（BizLink Holding In",
+     "shares": 46000,
      "weight": 0.73
+    },
+    {
+     "code": "6805",
+     "name": "富世達",
+     "shares": 42000,
+     "weight": 0.72
+    },
+    {
+     "code": "8046",
+     "name": "南亞電路板",
+     "shares": 106000,
+     "weight": 0.72
     },
     {
      "code": "6781",
@@ -9388,17 +9601,17 @@
      "code": "4746",
      "name": "台耀化學",
      "shares": 156000,
-     "weight": 0.07
+     "weight": 0.08
     }
    ],
    "issuer": "野村",
    "name": "主動野村臺灣高息",
-   "nav": 8.39,
-   "nav_date": "2026-12-09",
-   "premium_note": "NAV 2026-12-09 與收盤價 2026-12-10 非同日,不計折溢價",
-   "premium_pct": null,
+   "nav": 8.51,
+   "nav_date": "2026-12-10",
+   "premium_note": null,
+   "premium_pct": 0.0,
    "quote_date": "2026-12-10",
-   "scale": 8932014378.0,
+   "scale": 9061676338.0,
    "status": "ok"
   }
  },
@@ -9461,7 +9674,7 @@
     {
      "etf": "00985A",
      "shares": 1419000,
-     "weight": 0.45
+     "weight": 0.44
     }
    ],
    "name": "統一企業",
@@ -9469,24 +9682,26 @@
    "recent_events": [],
    "total_shares": 2333000,
    "total_value": 183607100,
-   "total_weight": 1.51
+   "total_weight": 1.5
   },
   "1301": {
    "close": 59.7,
-   "etf_count": 1,
-   "etfs": [
-    {
-     "etf": "00985A",
-     "shares": 403000,
-     "weight": 0.1
-    }
-   ],
+   "etf_count": 0,
+   "etfs": [],
    "name": "台灣塑膠工業",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 403000,
-   "total_value": 24059100,
-   "total_weight": 0.1
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "REMOVE"
+    }
+   ],
+   "total_shares": 0,
+   "total_value": 0,
+   "total_weight": 0.0
   },
   "1303": {
    "close": 247.0,
@@ -9560,12 +9775,12 @@
     {
      "etf": "00980A",
      "shares": 2900000,
-     "weight": 4.52
+     "weight": 4.62
     },
     {
      "etf": "00984A",
      "shares": 1088000,
-     "weight": 2.96
+     "weight": 3.01
     },
     {
      "etf": "00987A",
@@ -9585,7 +9800,7 @@
     {
      "etf": "00993A",
      "shares": 1126000,
-     "weight": 3.74
+     "weight": 3.83
     },
     {
      "etf": "00994A",
@@ -9600,7 +9815,7 @@
     {
      "etf": "00999A",
      "shares": 878000,
-     "weight": 2.35
+     "weight": 2.39
     }
    ],
    "name": "南亞",
@@ -9608,7 +9823,7 @@
    "recent_events": [],
    "total_shares": 70051121,
    "total_value": 17302626887,
-   "total_weight": 68.3867
+   "total_weight": 68.6667
   },
   "1326": {
    "close": 62.6,
@@ -9622,7 +9837,7 @@
     {
      "etf": "00984A",
      "shares": 3116000,
-     "weight": 2.2
+     "weight": 2.19
     },
     {
      "etf": "00995A",
@@ -9635,7 +9850,7 @@
    "recent_events": [],
    "total_shares": 26416000,
    "total_value": 1653641600,
-   "total_weight": 3.68
+   "total_weight": 3.67
   },
   "1402": {
    "close": 25.8,
@@ -9661,7 +9876,7 @@
     {
      "etf": "00984A",
      "shares": 3554000,
-     "weight": 0.84
+     "weight": 0.89
     }
    ],
    "name": "新纖",
@@ -9669,7 +9884,7 @@
    "recent_events": [],
    "total_shares": 3554000,
    "total_value": 79431900,
-   "total_weight": 0.84
+   "total_weight": 0.89
   },
   "1476": {
    "close": 389.0,
@@ -9698,7 +9913,7 @@
     {
      "etf": "00984A",
      "shares": 155000,
-     "weight": 0.69
+     "weight": 0.68
     },
     {
      "etf": "00991A",
@@ -9716,7 +9931,7 @@
    "recent_events": [],
    "total_shares": 1185970,
    "total_value": 461342330,
-   "total_weight": 4.839
+   "total_weight": 4.829
   },
   "1477": {
    "close": 272.0,
@@ -9747,20 +9962,22 @@
   },
   "1504": {
    "close": 58.9,
-   "etf_count": 1,
-   "etfs": [
-    {
-     "etf": "00985A",
-     "shares": 2177000,
-     "weight": 0.51
-    }
-   ],
+   "etf_count": 0,
+   "etfs": [],
    "name": "東元電機",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 2177000,
-   "total_value": 128225300,
-   "total_weight": 0.51
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "REMOVE"
+    }
+   ],
+   "total_shares": 0,
+   "total_value": 0,
+   "total_weight": 0.0
   },
   "1519": {
    "close": 494.5,
@@ -9826,7 +10043,7 @@
     {
      "etf": "00984A",
      "shares": 272000,
-     "weight": 2.17
+     "weight": 2.14
     },
     {
      "etf": "00992A",
@@ -9849,7 +10066,7 @@
    "recent_events": [],
    "total_shares": 4925000,
    "total_value": 3457350000,
-   "total_weight": 12.221
+   "total_weight": 12.191
   },
   "1590": {
    "close": 981.0,
@@ -9902,7 +10119,7 @@
     {
      "etf": "00984A",
      "shares": 1864000,
-     "weight": 0.82
+     "weight": 0.83
     }
    ],
    "name": "和益",
@@ -9910,7 +10127,7 @@
    "recent_events": [],
    "total_shares": 1864000,
    "total_value": 74000800,
-   "total_weight": 0.82
+   "total_weight": 0.83
   },
   "1717": {
    "close": 52.3,
@@ -9970,7 +10187,7 @@
   },
   "1802": {
    "close": 64.6,
-   "etf_count": 2,
+   "etf_count": 3,
    "etfs": [
     {
      "etf": "00981A",
@@ -9980,15 +10197,28 @@
     {
      "etf": "00984A",
      "shares": 2389000,
-     "weight": 1.6
+     "weight": 1.73
+    },
+    {
+     "etf": "00985A",
+     "shares": 4142000,
+     "weight": 1.07
     }
    ],
    "name": "台玻",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 2390000,
-   "total_value": 154394000,
-   "total_weight": 1.6
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "ADD"
+    }
+   ],
+   "total_shares": 6532000,
+   "total_value": 421967200,
+   "total_weight": 2.8
   },
   "1815": {
    "close": 113.0,
@@ -10071,7 +10301,7 @@
     {
      "etf": "00984A",
      "shares": 1638000,
-     "weight": 1.6
+     "weight": 1.66
     }
    ],
    "name": "東和鋼鐵企業",
@@ -10079,7 +10309,7 @@
    "recent_events": [],
    "total_shares": 2172000,
    "total_value": 195697200,
-   "total_weight": 2.9368
+   "total_weight": 2.9968
   },
   "2027": {
    "close": 46.15,
@@ -10088,7 +10318,7 @@
     {
      "etf": "00985A",
      "shares": 2615000,
-     "weight": 0.49
+     "weight": 0.48
     },
     {
      "etf": "00993A",
@@ -10098,7 +10328,7 @@
     {
      "etf": "00999A",
      "shares": 1813000,
-     "weight": 0.94
+     "weight": 0.92
     }
    ],
    "name": "大成不銹鋼工業",
@@ -10106,7 +10336,7 @@
    "recent_events": [],
    "total_shares": 4771000,
    "total_value": 220181650,
-   "total_weight": 1.65
+   "total_weight": 1.62
   },
   "2049": {
    "close": 319.0,
@@ -10120,7 +10350,7 @@
     {
      "etf": "00993A",
      "shares": 77000,
-     "weight": 0.33
+     "weight": 0.34
     }
    ],
    "name": "上銀",
@@ -10128,7 +10358,7 @@
    "recent_events": [],
    "total_shares": 378000,
    "total_value": 120582000,
-   "total_weight": 0.41
+   "total_weight": 0.42
   },
   "2059": {
    "close": 6525.0,
@@ -10192,7 +10422,7 @@
     {
      "etf": "00980A",
      "shares": 84000,
-     "weight": 3.5
+     "weight": 3.53
     },
     {
      "etf": "00982A",
@@ -10201,8 +10431,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 103000,
-     "weight": 2.65
+     "shares": 116000,
+     "weight": 3.01
     },
     {
      "etf": "00987A",
@@ -10222,12 +10452,12 @@
     {
      "etf": "00993A",
      "shares": 25000,
-     "weight": 2.22
+     "weight": 2.24
     },
     {
      "etf": "00999A",
      "shares": 45000,
-     "weight": 3.22
+     "weight": 3.24
     }
    ],
    "name": "川湖",
@@ -10239,11 +10469,18 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "INCREASE"
+    },
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "INCREASE"
     }
    ],
-   "total_shares": 2097094,
-   "total_value": 13683538350,
-   "total_weight": 50.9919
+   "total_shares": 2110094,
+   "total_value": 13768363350,
+   "total_weight": 51.4219
   },
   "2207": {
    "close": 530.0,
@@ -10252,7 +10489,7 @@
     {
      "etf": "00984A",
      "shares": 103000,
-     "weight": 0.6
+     "weight": 0.61
     }
    ],
    "name": "和泰",
@@ -10260,7 +10497,7 @@
    "recent_events": [],
    "total_shares": 103000,
    "total_value": 54590000,
-   "total_weight": 0.6
+   "total_weight": 0.61
   },
   "2301": {
    "close": 211.0,
@@ -10370,8 +10607,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 10318000,
-     "weight": 3.59
+     "shares": 8583000,
+     "weight": 3.01
     },
     {
      "etf": "00991A",
@@ -10381,7 +10618,7 @@
     {
      "etf": "00993A",
      "shares": 460000,
-     "weight": 0.55
+     "weight": 0.56
     },
     {
      "etf": "00994A",
@@ -10406,15 +10643,22 @@
     },
     {
      "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    },
+    {
+     "date": "2026-12-10",
      "etf": "00995A",
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "DECREASE"
     }
    ],
-   "total_shares": 102818000,
-   "total_value": 9058265800,
-   "total_weight": 15.5559
+   "total_shares": 101083000,
+   "total_value": 8905412300,
+   "total_weight": 14.9859
   },
   "2308": {
    "close": 1045.0,
@@ -10468,7 +10712,7 @@
     {
      "etf": "00980A",
      "shares": 404000,
-     "weight": 2.74
+     "weight": 2.72
     },
     {
      "etf": "00981A",
@@ -10478,7 +10722,7 @@
     {
      "etf": "00985A",
      "shares": 348000,
-     "weight": 1.46
+     "weight": 1.45
     },
     {
      "etf": "00991A",
@@ -10508,7 +10752,7 @@
     {
      "etf": "00999A",
      "shares": 156000,
-     "weight": 1.82
+     "weight": 1.8
     }
    ],
    "name": "台達電",
@@ -10524,7 +10768,7 @@
    ],
    "total_shares": 15596287,
    "total_value": 16298119915,
-   "total_weight": 34.7323
+   "total_weight": 34.6823
   },
   "2313": {
    "close": 226.0,
@@ -10558,7 +10802,7 @@
     {
      "etf": "00984A",
      "shares": 328000,
-     "weight": 0.8
+     "weight": 0.83
     },
     {
      "etf": "00991A",
@@ -10576,7 +10820,7 @@
    "recent_events": [],
    "total_shares": 7798103,
    "total_value": 1762371278,
-   "total_weight": 4.698
+   "total_weight": 4.728
   },
   "2316": {
    "close": 135.0,
@@ -10622,7 +10866,7 @@
     {
      "etf": "00980A",
      "shares": 2108000,
-     "weight": 2.96
+     "weight": 2.9
     },
     {
      "etf": "00981A",
@@ -10632,12 +10876,12 @@
     {
      "etf": "00984A",
      "shares": 374000,
-     "weight": 0.92
+     "weight": 0.89
     },
     {
      "etf": "00985A",
      "shares": 2047000,
-     "weight": 1.77
+     "weight": 1.74
     },
     {
      "etf": "00991A",
@@ -10663,7 +10907,7 @@
    ],
    "total_shares": 15972000,
    "total_value": 3402036000,
-   "total_weight": 11.2164
+   "total_weight": 11.0964
   },
   "2327": {
    "close": 367.5,
@@ -10687,7 +10931,7 @@
     {
      "etf": "00980A",
      "shares": 320000,
-     "weight": 0.74
+     "weight": 0.76
     },
     {
      "etf": "00981A",
@@ -10701,8 +10945,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 1834000,
-     "weight": 2.63
+     "shares": 1666000,
+     "weight": 2.44
     },
     {
      "etf": "00995A",
@@ -10712,10 +10956,18 @@
    ],
    "name": "國巨",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 35104000,
-   "total_value": 12900720000,
-   "total_weight": 10.6055
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    }
+   ],
+   "total_shares": 34936000,
+   "total_value": 12838980000,
+   "total_weight": 10.4355
   },
   "2330": {
    "close": 2110.0,
@@ -10789,7 +11041,7 @@
     {
      "etf": "00980A",
      "shares": 753000,
-     "weight": 10.41
+     "weight": 10.25
     },
     {
      "etf": "00981A",
@@ -10804,12 +11056,12 @@
     {
      "etf": "00984A",
      "shares": 115000,
-     "weight": 2.78
+     "weight": 2.72
     },
     {
      "etf": "00985A",
      "shares": 1432000,
-     "weight": 12.22
+     "weight": 12.03
     },
     {
      "etf": "00987A",
@@ -10829,7 +11081,7 @@
     {
      "etf": "00993A",
      "shares": 405000,
-     "weight": 11.94
+     "weight": 11.75
     },
     {
      "etf": "00994A",
@@ -10844,7 +11096,7 @@
     {
      "etf": "00999A",
      "shares": 288000,
-     "weight": 6.84
+     "weight": 6.71
     }
    ],
    "name": "台積電",
@@ -10867,7 +11119,7 @@
    ],
    "total_shares": 52737344,
    "total_value": 111275795840,
-   "total_weight": 271.9485
+   "total_weight": 271.2185
   },
   "2337": {
    "close": 66.4,
@@ -10898,12 +11150,12 @@
     {
      "etf": "00980A",
      "shares": 2057000,
-     "weight": 1.46
+     "weight": 1.45
     },
     {
      "etf": "00985A",
-     "shares": 2709000,
-     "weight": 1.19
+     "shares": 3410000,
+     "weight": 1.48
     },
     {
      "etf": "00992A",
@@ -10913,15 +11165,23 @@
     {
      "etf": "00993A",
      "shares": 1462000,
-     "weight": 2.22
+     "weight": 2.19
     }
    ],
    "name": "華邦電",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 7405000,
-   "total_value": 807145000,
-   "total_weight": 5.201
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "INCREASE"
+    }
+   ],
+   "total_shares": 8106000,
+   "total_value": 883554000,
+   "total_weight": 5.451
   },
   "2345": {
    "close": 1685.0,
@@ -10975,7 +11235,7 @@
     {
      "etf": "00980A",
      "shares": 100000,
-     "weight": 1.08
+     "weight": 1.09
     },
     {
      "etf": "00981A",
@@ -10989,8 +11249,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 441000,
-     "weight": 2.95
+     "shares": 392000,
+     "weight": 2.63
     },
     {
      "etf": "00991A",
@@ -11042,15 +11302,22 @@
     },
     {
      "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    },
+    {
+     "date": "2026-12-10",
      "etf": "00994A",
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "INCREASE"
     }
    ],
-   "total_shares": 18326343,
-   "total_value": 30879887955,
-   "total_weight": 50.2573
+   "total_shares": 18277343,
+   "total_value": 30797322955,
+   "total_weight": 49.9473
   },
   "2347": {
    "close": 71.3,
@@ -11143,7 +11410,7 @@
     {
      "etf": "00984A",
      "shares": 96000,
-     "weight": 0.84
+     "weight": 0.83
     },
     {
      "etf": "00992A",
@@ -11158,7 +11425,7 @@
     {
      "etf": "00999A",
      "shares": 238000,
-     "weight": 2.04
+     "weight": 2.02
     }
    ],
    "name": "華碩電腦",
@@ -11166,7 +11433,7 @@
    "recent_events": [],
    "total_shares": 677000,
    "total_value": 519936000,
-   "total_weight": 6.7509
+   "total_weight": 6.7209
   },
   "2360": {
    "close": 1120.0,
@@ -11205,7 +11472,7 @@
     {
      "etf": "00980A",
      "shares": 110000,
-     "weight": 0.81
+     "weight": 0.79
     },
     {
      "etf": "00981A",
@@ -11226,7 +11493,7 @@
    ],
    "total_shares": 1222502,
    "total_value": 1369202240,
-   "total_weight": 6.755
+   "total_weight": 6.735
   },
   "2368": {
    "close": 719.0,
@@ -11280,7 +11547,7 @@
     {
      "etf": "00980A",
      "shares": 431000,
-     "weight": 2.09
+     "weight": 2.0
     },
     {
      "etf": "00981A",
@@ -11295,12 +11562,12 @@
     {
      "etf": "00984A",
      "shares": 92000,
-     "weight": 0.78
+     "weight": 0.74
     },
     {
      "etf": "00985A",
      "shares": 643000,
-     "weight": 1.92
+     "weight": 1.84
     },
     {
      "etf": "00991A",
@@ -11315,7 +11582,7 @@
     {
      "etf": "00993A",
      "shares": 111000,
-     "weight": 1.15
+     "weight": 1.1
     },
     {
      "etf": "00994A",
@@ -11330,7 +11597,7 @@
     {
      "etf": "00999A",
      "shares": 192000,
-     "weight": 1.6
+     "weight": 1.52
     }
    ],
    "name": "金像電",
@@ -11346,7 +11613,7 @@
    ],
    "total_shares": 24055263,
    "total_value": 17295734097,
-   "total_weight": 40.6993
+   "total_weight": 40.3593
   },
   "2376": {
    "close": 234.0,
@@ -11355,7 +11622,7 @@
     {
      "etf": "00980A",
      "shares": 739000,
-     "weight": 1.19
+     "weight": 1.12
     },
     {
      "etf": "00982A",
@@ -11365,7 +11632,7 @@
     {
      "etf": "00985A",
      "shares": 2039000,
-     "weight": 2.03
+     "weight": 1.9
     },
     {
      "etf": "00992A",
@@ -11378,7 +11645,7 @@
    "recent_events": [],
    "total_shares": 5077000,
    "total_value": 1188018000,
-   "total_weight": 4.5615
+   "total_weight": 4.3615
   },
   "2377": {
    "close": 124.5,
@@ -11397,12 +11664,12 @@
     {
      "etf": "00984A",
      "shares": 570000,
-     "weight": 0.82
+     "weight": 0.8
     },
     {
      "etf": "00985A",
      "shares": 186000,
-     "weight": 0.1
+     "weight": 0.09
     }
    ],
    "name": "微星科技",
@@ -11410,7 +11677,7 @@
    "recent_events": [],
    "total_shares": 3146000,
    "total_value": 391677000,
-   "total_weight": 1.9961
+   "total_weight": 1.9661
   },
   "2379": {
    "close": 694.0,
@@ -11444,7 +11711,7 @@
     {
      "etf": "00984A",
      "shares": 80000,
-     "weight": 0.65
+     "weight": 0.62
     }
    ],
    "name": "瑞昱半導體",
@@ -11460,7 +11727,7 @@
    ],
    "total_shares": 789000,
    "total_value": 547566000,
-   "total_weight": 6.3393
+   "total_weight": 6.3093
   },
   "2382": {
    "close": 268.0,
@@ -11494,7 +11761,7 @@
     {
      "etf": "00980A",
      "shares": 791000,
-     "weight": 1.39
+     "weight": 1.37
     },
     {
      "etf": "00981A",
@@ -11519,7 +11786,7 @@
     {
      "etf": "00999A",
      "shares": 1048500,
-     "weight": 3.15
+     "weight": 3.1
     }
    ],
    "name": "廣達電腦",
@@ -11535,7 +11802,7 @@
    ],
    "total_shares": 5142500,
    "total_value": 1378190000,
-   "total_weight": 9.533
+   "total_weight": 9.463
   },
   "2383": {
    "close": 3970.0,
@@ -11609,7 +11876,7 @@
     {
      "etf": "00980A",
      "shares": 233000,
-     "weight": 5.95
+     "weight": 5.96
     },
     {
      "etf": "00981A",
@@ -11624,12 +11891,12 @@
     {
      "etf": "00984A",
      "shares": 25000,
-     "weight": 1.12
+     "weight": 1.11
     },
     {
      "etf": "00985A",
      "shares": 236000,
-     "weight": 3.72
+     "weight": 3.73
     },
     {
      "etf": "00987A",
@@ -11649,7 +11916,7 @@
     {
      "etf": "00993A",
      "shares": 175000,
-     "weight": 9.53
+     "weight": 9.56
     },
     {
      "etf": "00994A",
@@ -11672,7 +11939,7 @@
    "recent_events": [],
    "total_shares": 15118176,
    "total_value": 60019158720,
-   "total_weight": 144.5581
+   "total_weight": 144.5981
   },
   "2395": {
    "close": 674.0,
@@ -11731,7 +11998,7 @@
     {
      "etf": "00993A",
      "shares": 90000,
-     "weight": 0.84
+     "weight": 0.83
     },
     {
      "etf": "00994A",
@@ -11744,7 +12011,7 @@
    "recent_events": [],
    "total_shares": 2609187,
    "total_value": 1758592038,
-   "total_weight": 11.4947
+   "total_weight": 11.4847
   },
   "2404": {
    "close": 966.0,
@@ -11758,7 +12025,7 @@
     {
      "etf": "00984A",
      "shares": 105000,
-     "weight": 1.12
+     "weight": 1.14
     },
     {
      "etf": "00991A",
@@ -11784,7 +12051,7 @@
    ],
    "total_shares": 448000,
    "total_value": 432768000,
-   "total_weight": 2.4987
+   "total_weight": 2.5187
   },
   "2408": {
    "close": 325.0,
@@ -11808,7 +12075,7 @@
     {
      "etf": "00980A",
      "shares": 1028000,
-     "weight": 2.11
+     "weight": 2.15
     },
     {
      "etf": "00981A",
@@ -11818,12 +12085,12 @@
     {
      "etf": "00984A",
      "shares": 223000,
-     "weight": 0.8
+     "weight": 0.81
     },
     {
      "etf": "00985A",
      "shares": 726000,
-     "weight": 0.92
+     "weight": 0.94
     },
     {
      "etf": "00991A",
@@ -11838,7 +12105,7 @@
     {
      "etf": "00993A",
      "shares": 609000,
-     "weight": 2.66
+     "weight": 2.72
     }
    ],
    "name": "南亞科",
@@ -11846,7 +12113,7 @@
    "recent_events": [],
    "total_shares": 8586000,
    "total_value": 2790450000,
-   "total_weight": 13.5351
+   "total_weight": 13.6651
   },
   "2409": {
    "close": 24.05,
@@ -11855,7 +12122,7 @@
     {
      "etf": "00984A",
      "shares": 2926000,
-     "weight": 0.8
+     "weight": 0.79
     }
    ],
    "name": "友達",
@@ -11863,7 +12130,7 @@
    "recent_events": [],
    "total_shares": 2926000,
    "total_value": 70370300,
-   "total_weight": 0.8
+   "total_weight": 0.79
   },
   "2412": {
    "close": 169.0,
@@ -11914,7 +12181,7 @@
     {
      "etf": "00999A",
      "shares": 890000,
-     "weight": 0.94
+     "weight": 0.95
     }
    ],
    "name": "超豐",
@@ -11922,7 +12189,7 @@
    "recent_events": [],
    "total_shares": 4281000,
    "total_value": 413116500,
-   "total_weight": 1.7564
+   "total_weight": 1.7664
   },
   "2449": {
    "close": 180.0,
@@ -11991,7 +12258,7 @@
     {
      "etf": "00999A",
      "shares": 454000,
-     "weight": 1.13
+     "weight": 1.16
     }
    ],
    "name": "創見",
@@ -11999,7 +12266,7 @@
    "recent_events": [],
    "total_shares": 1320000,
    "total_value": 305580000,
-   "total_weight": 1.8073
+   "total_weight": 1.8373
   },
   "2454": {
    "close": 3795.0,
@@ -12073,7 +12340,7 @@
     {
      "etf": "00980A",
      "shares": 265000,
-     "weight": 6.23
+     "weight": 6.48
     },
     {
      "etf": "00981A",
@@ -12088,12 +12355,12 @@
     {
      "etf": "00984A",
      "shares": 82000,
-     "weight": 3.37
+     "weight": 3.49
     },
     {
      "etf": "00985A",
      "shares": 132000,
-     "weight": 1.91
+     "weight": 2.0
     },
     {
      "etf": "00987A",
@@ -12113,7 +12380,7 @@
     {
      "etf": "00993A",
      "shares": 39000,
-     "weight": 1.95
+     "weight": 2.04
     },
     {
      "etf": "00994A",
@@ -12128,7 +12395,7 @@
     {
      "etf": "00999A",
      "shares": 111000,
-     "weight": 4.48
+     "weight": 4.65
     }
    ],
    "name": "聯發科",
@@ -12136,7 +12403,7 @@
    "recent_events": [],
    "total_shares": 16558059,
    "total_value": 62837833905,
-   "total_weight": 142.8027
+   "total_weight": 143.5227
   },
   "2455": {
    "close": 332.0,
@@ -12200,7 +12467,7 @@
     {
      "etf": "00993A",
      "shares": 74000,
-     "weight": 0.33
+     "weight": 0.34
     },
     {
      "etf": "00994A",
@@ -12218,7 +12485,7 @@
    "recent_events": [],
    "total_shares": 3839000,
    "total_value": 1274548000,
-   "total_weight": 13.893
+   "total_weight": 13.903
   },
   "2464": {
    "close": 184.5,
@@ -12227,7 +12494,7 @@
     {
      "etf": "00984A",
      "shares": 506000,
-     "weight": 0.99
+     "weight": 1.05
     }
    ],
    "name": "盟立",
@@ -12235,7 +12502,7 @@
    "recent_events": [],
    "total_shares": 506000,
    "total_value": 93357000,
-   "total_weight": 0.99
+   "total_weight": 1.05
   },
   "2466": {
    "close": 397.5,
@@ -12244,7 +12511,7 @@
     {
      "etf": "00984A",
      "shares": 186000,
-     "weight": 0.87
+     "weight": 0.83
     }
    ],
    "name": "冠西",
@@ -12252,7 +12519,7 @@
    "recent_events": [],
    "total_shares": 186000,
    "total_value": 73935000,
-   "total_weight": 0.87
+   "total_weight": 0.83
   },
   "2467": {
    "close": 290.5,
@@ -12354,7 +12621,7 @@
     {
      "etf": "00984A",
      "shares": 390000,
-     "weight": 0.89
+     "weight": 0.91
     }
    ],
    "name": "潤弘精密",
@@ -12362,7 +12629,7 @@
    "recent_events": [],
    "total_shares": 390000,
    "total_value": 80925000,
-   "total_weight": 0.89
+   "total_weight": 0.91
   },
   "2603": {
    "close": 259.5,
@@ -12386,12 +12653,12 @@
     {
      "etf": "00984A",
      "shares": 1026000,
-     "weight": 3.08
+     "weight": 2.99
     },
     {
      "etf": "00985A",
      "shares": 1321000,
-     "weight": 1.4
+     "weight": 1.37
     },
     {
      "etf": "00991A",
@@ -12401,12 +12668,12 @@
     {
      "etf": "00993A",
      "shares": 46000,
-     "weight": 0.17
+     "weight": 0.16
     },
     {
      "etf": "00999A",
      "shares": 921000,
-     "weight": 2.71
+     "weight": 2.64
     }
    ],
    "name": "長榮海運",
@@ -12422,7 +12689,7 @@
    ],
    "total_shares": 4607000,
    "total_value": 1195516500,
-   "total_weight": 13.2488
+   "total_weight": 13.0488
   },
   "2606": {
    "close": 68.5,
@@ -12448,20 +12715,28 @@
     {
      "etf": "00984A",
      "shares": 2403000,
-     "weight": 1.59
+     "weight": 1.54
     },
     {
      "etf": "00985A",
-     "shares": 5889000,
-     "weight": 1.37
+     "shares": 4355000,
+     "weight": 0.99
     }
    ],
    "name": "陽明",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 8292000,
-   "total_value": 475131600,
-   "total_weight": 2.96
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    }
+   ],
+   "total_shares": 6758000,
+   "total_value": 387233400,
+   "total_weight": 2.53
   },
   "2610": {
    "close": 21.25,
@@ -12470,7 +12745,7 @@
     {
      "etf": "00985A",
      "shares": 15462000,
-     "weight": 1.26
+     "weight": 1.31
     },
     {
      "etf": "00995A",
@@ -12483,7 +12758,7 @@
    "recent_events": [],
    "total_shares": 15464000,
    "total_value": 328610000,
-   "total_weight": 1.26
+   "total_weight": 1.31
   },
   "2615": {
    "close": 102.0,
@@ -12633,7 +12908,7 @@
     {
      "etf": "00984A",
      "shares": 1302000,
-     "weight": 0.63
+     "weight": 0.61
     },
     {
      "etf": "00991A",
@@ -12643,7 +12918,7 @@
     {
      "etf": "00999A",
      "shares": 2936388,
-     "weight": 1.39
+     "weight": 1.34
     }
    ],
    "name": "華南金控",
@@ -12651,7 +12926,7 @@
    "recent_events": [],
    "total_shares": 4246478,
    "total_value": 176016513,
-   "total_weight": 2.021
+   "total_weight": 1.951
   },
   "2881": {
    "close": 123.0,
@@ -12680,7 +12955,7 @@
     {
      "etf": "00984A",
      "shares": 954000,
-     "weight": 1.34
+     "weight": 1.32
     },
     {
      "etf": "00991A",
@@ -12698,7 +12973,7 @@
    "recent_events": [],
    "total_shares": 9084194,
    "total_value": 1117355862,
-   "total_weight": 3.972
+   "total_weight": 3.952
   },
   "2882": {
    "close": 95.6,
@@ -12794,7 +13069,7 @@
     {
      "etf": "00980A",
      "shares": 5156622,
-     "weight": 1.31
+     "weight": 1.32
     },
     {
      "etf": "00984A",
@@ -12812,7 +13087,7 @@
    "recent_events": [],
    "total_shares": 30295622,
    "total_value": 1202736193,
-   "total_weight": 6.39
+   "total_weight": 6.4
   },
   "2885": {
    "close": 62.2,
@@ -12841,7 +13116,7 @@
     {
      "etf": "00984A",
      "shares": 1811880,
-     "weight": 1.27
+     "weight": 1.26
     },
     {
      "etf": "00991A",
@@ -12851,7 +13126,7 @@
     {
      "etf": "00993A",
      "shares": 439000,
-     "weight": 0.37
+     "weight": 0.38
     },
     {
      "etf": "00995A",
@@ -12911,7 +13186,7 @@
     {
      "etf": "00999A",
      "shares": 3133000,
-     "weight": 1.6
+     "weight": 1.61
     }
    ],
    "name": "兆豐金融控股",
@@ -12919,7 +13194,7 @@
    "recent_events": [],
    "total_shares": 30573000,
    "total_value": 1420115850,
-   "total_weight": 5.7801
+   "total_weight": 5.7901
   },
   "2887": {
    "close": 32.1,
@@ -13038,7 +13313,7 @@
     {
      "etf": "00980A",
      "shares": 4151000,
-     "weight": 1.64
+     "weight": 1.61
     },
     {
      "etf": "00981A",
@@ -13048,7 +13323,7 @@
     {
      "etf": "00984A",
      "shares": 1816000,
-     "weight": 1.25
+     "weight": 1.23
     },
     {
      "etf": "00991A",
@@ -13061,7 +13336,7 @@
    "recent_events": [],
    "total_shares": 26892510,
    "total_value": 1621618353,
-   "total_weight": 8.311
+   "total_weight": 8.261
   },
   "2892": {
    "close": 36.25,
@@ -13070,12 +13345,12 @@
     {
      "etf": "00984A",
      "shares": 1649000,
-     "weight": 0.66
+     "weight": 0.67
     },
     {
      "etf": "00999A",
      "shares": 3651000,
-     "weight": 1.43
+     "weight": 1.46
     }
    ],
    "name": "第一金",
@@ -13083,7 +13358,7 @@
    "recent_events": [],
    "total_shares": 5300000,
    "total_value": 192125000,
-   "total_weight": 2.09
+   "total_weight": 2.13
   },
   "2912": {
    "close": 206.5,
@@ -13159,7 +13434,7 @@
     {
      "etf": "00980A",
      "shares": 69000,
-     "weight": 1.93
+     "weight": 1.9
     },
     {
      "etf": "00982A",
@@ -13169,12 +13444,12 @@
     {
      "etf": "00984A",
      "shares": 4000,
-     "weight": 0.2
+     "weight": 0.19
     },
     {
      "etf": "00985A",
      "shares": 110000,
-     "weight": 1.9
+     "weight": 1.87
     },
     {
      "etf": "00987A",
@@ -13189,7 +13464,7 @@
     {
      "etf": "00993A",
      "shares": 11000,
-     "weight": 0.66
+     "weight": 0.65
     },
     {
      "etf": "00995A",
@@ -13199,7 +13474,7 @@
     {
      "etf": "00999A",
      "shares": 42000,
-     "weight": 2.02
+     "weight": 1.98
     }
    ],
    "name": "大立光",
@@ -13215,7 +13490,7 @@
    ],
    "total_shares": 2079101,
    "total_value": 8888156775,
-   "total_weight": 39.0833
+   "total_weight": 38.9633
   },
   "3014": {
    "close": 120.0,
@@ -13301,7 +13576,7 @@
     {
      "etf": "00980A",
      "shares": 157000,
-     "weight": 2.61
+     "weight": 2.57
     },
     {
      "etf": "00981A",
@@ -13316,12 +13591,12 @@
     {
      "etf": "00984A",
      "shares": 52000,
-     "weight": 1.51
+     "weight": 1.48
     },
     {
      "etf": "00985A",
      "shares": 165000,
-     "weight": 1.69
+     "weight": 1.67
     },
     {
      "etf": "00987A",
@@ -13341,7 +13616,7 @@
     {
      "etf": "00993A",
      "shares": 78000,
-     "weight": 2.76
+     "weight": 2.72
     },
     {
      "etf": "00994A",
@@ -13356,7 +13631,7 @@
     {
      "etf": "00999A",
      "shares": 67000,
-     "weight": 1.91
+     "weight": 1.87
     }
    ],
    "name": "奇鋐",
@@ -13364,7 +13639,7 @@
    "recent_events": [],
    "total_shares": 20736674,
    "total_value": 52567468590,
-   "total_weight": 114.6654
+   "total_weight": 114.4954
   },
   "3023": {
    "close": 296.5,
@@ -13400,7 +13675,7 @@
     {
      "etf": "00980A",
      "shares": 381000,
-     "weight": 0.95
+     "weight": 0.96
     },
     {
      "etf": "00992A",
@@ -13418,7 +13693,7 @@
    "recent_events": [],
    "total_shares": 2185000,
    "total_value": 856520000,
-   "total_weight": 5.6538
+   "total_weight": 5.6638
   },
   "3028": {
    "close": 52.8,
@@ -13506,17 +13781,17 @@
     {
      "etf": "00980A",
      "shares": 906000,
-     "weight": 0.95
+     "weight": 0.98
     },
     {
      "etf": "00985A",
-     "shares": 4791000,
-     "weight": 3.08
+     "shares": 5803000,
+     "weight": 3.87
     },
     {
      "etf": "00993A",
      "shares": 94000,
-     "weight": 0.21
+     "weight": 0.22
     },
     {
      "etf": "00995A",
@@ -13533,11 +13808,18 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "ADD"
+    },
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "INCREASE"
     }
    ],
-   "total_shares": 8829206,
-   "total_value": 1478892005,
-   "total_weight": 6.6918
+   "total_shares": 9841206,
+   "total_value": 1648402005,
+   "total_weight": 7.5218
   },
   "3037": {
    "close": 671.0,
@@ -13596,7 +13878,7 @@
     {
      "etf": "00980A",
      "shares": 725000,
-     "weight": 3.17
+     "weight": 3.14
     },
     {
      "etf": "00981A",
@@ -13611,7 +13893,7 @@
     {
      "etf": "00985A",
      "shares": 1180000,
-     "weight": 3.18
+     "weight": 3.15
     },
     {
      "etf": "00987A",
@@ -13631,7 +13913,7 @@
     {
      "etf": "00993A",
      "shares": 463000,
-     "weight": 4.31
+     "weight": 4.27
     },
     {
      "etf": "00994A",
@@ -13646,7 +13928,7 @@
     {
      "etf": "00999A",
      "shares": 334000,
-     "weight": 2.51
+     "weight": 2.47
     }
    ],
    "name": "欣興",
@@ -13654,7 +13936,7 @@
    "recent_events": [],
    "total_shares": 45624899,
    "total_value": 30614307229,
-   "total_weight": 78.0123
+   "total_weight": 77.8723
   },
   "3044": {
    "close": 518.0,
@@ -13693,7 +13975,7 @@
     {
      "etf": "00980A",
      "shares": 785000,
-     "weight": 2.73
+     "weight": 2.62
     },
     {
      "etf": "00982A",
@@ -13703,7 +13985,7 @@
     {
      "etf": "00984A",
      "shares": 291000,
-     "weight": 1.77
+     "weight": 1.69
     },
     {
      "etf": "00991A",
@@ -13718,7 +14000,7 @@
     {
      "etf": "00993A",
      "shares": 47000,
-     "weight": 0.35
+     "weight": 0.33
     },
     {
      "etf": "00994A",
@@ -13733,7 +14015,7 @@
     {
      "etf": "00999A",
      "shares": 267000,
-     "weight": 1.6
+     "weight": 1.53
     }
    ],
    "name": "健鼎",
@@ -13749,7 +14031,7 @@
    ],
    "total_shares": 6633016,
    "total_value": 3435902288,
-   "total_weight": 19.306
+   "total_weight": 19.026
   },
   "3045": {
    "close": 126.5,
@@ -13758,7 +14040,7 @@
     {
      "etf": "00984A",
      "shares": 473000,
-     "weight": 0.69
+     "weight": 0.67
     },
     {
      "etf": "00991A",
@@ -13771,7 +14053,7 @@
    "recent_events": [],
    "total_shares": 474000,
    "total_value": 59961000,
-   "total_weight": 0.69
+   "total_weight": 0.67
   },
   "3081": {
    "close": 1690.0,
@@ -13820,12 +14102,12 @@
     {
      "etf": "00980A",
      "shares": 163600,
-     "weight": 1.81
+     "weight": 1.78
     },
     {
      "etf": "00985A",
-     "shares": 417000,
-     "weight": 2.84
+     "shares": 291000,
+     "weight": 1.96
     },
     {
      "etf": "00987A",
@@ -13840,7 +14122,7 @@
     {
      "etf": "00993A",
      "shares": 53000,
-     "weight": 1.25
+     "weight": 1.23
     },
     {
      "etf": "00994A",
@@ -13850,7 +14132,7 @@
     {
      "etf": "00999A",
      "shares": 84700,
-     "weight": 1.61
+     "weight": 1.58
     }
    ],
    "name": "聯  亞",
@@ -13865,15 +14147,22 @@
     },
     {
      "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    },
+    {
+     "date": "2026-12-10",
      "etf": "00994A",
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "INCREASE"
     }
    ],
-   "total_shares": 2089832,
-   "total_value": 3531816080,
-   "total_weight": 37.7846
+   "total_shares": 1963832,
+   "total_value": 3318876080,
+   "total_weight": 36.8246
   },
   "3090": {
    "close": 117.5,
@@ -13882,7 +14171,7 @@
     {
      "etf": "00999A",
      "shares": 599000,
-     "weight": 0.77
+     "weight": 0.78
     }
    ],
    "name": "日電貿",
@@ -13890,7 +14179,7 @@
    "recent_events": [],
    "total_shares": 599000,
    "total_value": 70382500,
-   "total_weight": 0.77
+   "total_weight": 0.78
   },
   "3105": {
    "close": 565.0,
@@ -13929,7 +14218,7 @@
     {
      "etf": "00984A",
      "shares": 152000,
-     "weight": 0.97
+     "weight": 0.96
     },
     {
      "etf": "00985A",
@@ -13939,7 +14228,7 @@
     {
      "etf": "00993A",
      "shares": 799000,
-     "weight": 6.23
+     "weight": 6.21
     },
     {
      "etf": "00994A",
@@ -13965,7 +14254,7 @@
    ],
    "total_shares": 13919000,
    "total_value": 7864235000,
-   "total_weight": 31.9779
+   "total_weight": 31.9479
   },
   "3131": {
    "close": 1465.0,
@@ -13991,7 +14280,7 @@
     {
      "etf": "00984A",
      "shares": 1234000,
-     "weight": 0.81
+     "weight": 0.79
     }
    ],
    "name": "正達國際",
@@ -13999,7 +14288,7 @@
    "recent_events": [],
    "total_shares": 1234000,
    "total_value": 70338000,
-   "total_weight": 0.81
+   "total_weight": 0.79
   },
   "3167": {
    "close": 619.0,
@@ -14033,7 +14322,7 @@
     {
      "etf": "00984A",
      "shares": 107000,
-     "weight": 0.75
+     "weight": 0.74
     },
     {
      "etf": "00994A",
@@ -14054,7 +14343,7 @@
    ],
    "total_shares": 1959593,
    "total_value": 1212988067,
-   "total_weight": 5.3264
+   "total_weight": 5.3164
   },
   "3189": {
    "close": 475.0,
@@ -14083,7 +14372,7 @@
     {
      "etf": "00980A",
      "shares": 410000,
-     "weight": 1.29
+     "weight": 1.26
     },
     {
      "etf": "00981A",
@@ -14093,12 +14382,12 @@
     {
      "etf": "00984A",
      "shares": 141000,
-     "weight": 0.78
+     "weight": 0.75
     },
     {
      "etf": "00985A",
      "shares": 724000,
-     "weight": 1.41
+     "weight": 1.37
     },
     {
      "etf": "00991A",
@@ -14113,7 +14402,7 @@
     {
      "etf": "00993A",
      "shares": 580000,
-     "weight": 3.9
+     "weight": 3.79
     },
     {
      "etf": "00994A",
@@ -14134,7 +14423,7 @@
    ],
    "total_shares": 19229013,
    "total_value": 9133781175,
-   "total_weight": 22.4126
+   "total_weight": 22.2026
   },
   "3231": {
    "close": 156.5,
@@ -14178,7 +14467,7 @@
     {
      "etf": "00980A",
      "shares": 1763000,
-     "weight": 1.79
+     "weight": 1.78
     },
     {
      "etf": "00981A",
@@ -14193,7 +14482,7 @@
     {
      "etf": "00984A",
      "shares": 449000,
-     "weight": 0.8
+     "weight": 0.79
     },
     {
      "etf": "00985A",
@@ -14226,7 +14515,7 @@
    "recent_events": [],
    "total_shares": 37673031,
    "total_value": 5895829352,
-   "total_weight": 17.7699
+   "total_weight": 17.7499
   },
   "3260": {
    "close": 276.0,
@@ -14297,7 +14586,7 @@
     {
      "etf": "00980A",
      "shares": 650000,
-     "weight": 0.65
+     "weight": 0.67
     },
     {
      "etf": "00981A",
@@ -14307,7 +14596,7 @@
     {
      "etf": "00984A",
      "shares": 145000,
-     "weight": 0.25
+     "weight": 0.26
     },
     {
      "etf": "00992A",
@@ -14327,7 +14616,7 @@
     {
      "etf": "00999A",
      "shares": 486000,
-     "weight": 0.83
+     "weight": 0.86
     }
    ],
    "name": "欣  銓",
@@ -14357,7 +14646,7 @@
    ],
    "total_shares": 16763633,
    "total_value": 2698944913,
-   "total_weight": 8.9511
+   "total_weight": 9.0111
   },
   "3293": {
    "close": 818.0,
@@ -14381,12 +14670,12 @@
     {
      "etf": "00980A",
      "shares": 110000,
-     "weight": 0.59
+     "weight": 0.58
     },
     {
      "etf": "00984A",
      "shares": 164000,
-     "weight": 1.53
+     "weight": 1.5
     },
     {
      "etf": "00991A",
@@ -14396,23 +14685,15 @@
     {
      "etf": "00999A",
      "shares": 150000,
-     "weight": 1.37
+     "weight": 1.35
     }
    ],
    "name": "鈊  象",
    "quote_date": "2026-12-10",
-   "recent_events": [
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 1014801,
    "total_value": 830107218,
-   "total_weight": 6.7267
+   "total_weight": 6.6667
   },
   "3374": {
    "close": 324.5,
@@ -14426,7 +14707,7 @@
     {
      "etf": "00984A",
      "shares": 202000,
-     "weight": 0.73
+     "weight": 0.74
     }
    ],
    "name": "精材科技股份有限公司",
@@ -14434,7 +14715,7 @@
    "recent_events": [],
    "total_shares": 223000,
    "total_value": 72363500,
-   "total_weight": 0.9193
+   "total_weight": 0.9293
   },
   "3406": {
    "close": 696.0,
@@ -14525,7 +14806,7 @@
     {
      "etf": "00980A",
      "shares": 59000,
-     "weight": 2.58
+     "weight": 2.5
     },
     {
      "etf": "00981A",
@@ -14540,7 +14821,7 @@
     {
      "etf": "00984A",
      "shares": 50000,
-     "weight": 3.81
+     "weight": 3.68
     },
     {
      "etf": "00987A",
@@ -14555,7 +14836,7 @@
     {
      "etf": "00993A",
      "shares": 48000,
-     "weight": 4.47
+     "weight": 4.34
     },
     {
      "etf": "00994A",
@@ -14570,7 +14851,7 @@
     {
      "etf": "00999A",
      "shares": 19000,
-     "weight": 1.42
+     "weight": 1.38
     }
    ],
    "name": "創意電子",
@@ -14589,18 +14870,11 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "INCREASE"
-    },
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "INCREASE"
     }
    ],
    "total_shares": 4004824,
    "total_value": 26311693680,
-   "total_weight": 76.3312
+   "total_weight": 75.9512
   },
   "3455": {
    "close": 143.5,
@@ -14689,7 +14963,7 @@
     {
      "etf": "00993A",
      "shares": 285000,
-     "weight": 6.14
+     "weight": 6.1
     },
     {
      "etf": "00994A",
@@ -14702,7 +14976,7 @@
    "recent_events": [],
    "total_shares": 2795960,
    "total_value": 4347717800,
-   "total_weight": 29.3332
+   "total_weight": 29.2932
   },
   "3529": {
    "close": 3220.0,
@@ -14741,7 +15015,7 @@
     {
      "etf": "00980A",
      "shares": 39000,
-     "weight": 0.79
+     "weight": 0.81
     },
     {
      "etf": "00982A",
@@ -14761,7 +15035,7 @@
     {
      "etf": "00999A",
      "shares": 49000,
-     "weight": 1.71
+     "weight": 1.74
     }
    ],
    "name": "力旺",
@@ -14769,7 +15043,7 @@
    "recent_events": [],
    "total_shares": 931771,
    "total_value": 3000302620,
-   "total_weight": 20.6188
+   "total_weight": 20.6688
   },
   "3533": {
    "close": 1555.0,
@@ -14909,7 +15183,7 @@
     {
      "etf": "00980A",
      "shares": 96000,
-     "weight": 2.9
+     "weight": 3.16
     },
     {
      "etf": "00981A",
@@ -14919,12 +15193,12 @@
     {
      "etf": "00984A",
      "shares": 31000,
-     "weight": 1.64
+     "weight": 1.77
     },
     {
      "etf": "00985A",
      "shares": 124000,
-     "weight": 2.32
+     "weight": 2.52
     },
     {
      "etf": "00987A",
@@ -14944,7 +15218,7 @@
     {
      "etf": "00993A",
      "shares": 38000,
-     "weight": 2.45
+     "weight": 2.67
     },
     {
      "etf": "00994A",
@@ -14959,7 +15233,7 @@
     {
      "etf": "00999A",
      "shares": 67000,
-     "weight": 3.48
+     "weight": 3.77
     }
    ],
    "name": "健策",
@@ -14982,7 +15256,7 @@
    ],
    "total_shares": 7210633,
    "total_value": 36774228300,
-   "total_weight": 91.3576
+   "total_weight": 92.4576
   },
   "3661": {
    "close": 4160.0,
@@ -15041,7 +15315,7 @@
     {
      "etf": "00985A",
      "shares": 44000,
-     "weight": 0.72
+     "weight": 0.73
     },
     {
      "etf": "00992A",
@@ -15072,7 +15346,7 @@
    ],
    "total_shares": 1761241,
    "total_value": 7326762560,
-   "total_weight": 36.8013
+   "total_weight": 36.8113
   },
   "3665": {
    "close": 1435.0,
@@ -15116,7 +15390,7 @@
     {
      "etf": "00980A",
      "shares": 70336,
-     "weight": 0.66
+     "weight": 0.65
     },
     {
      "etf": "00981A",
@@ -15126,12 +15400,12 @@
     {
      "etf": "00984A",
      "shares": 33000,
-     "weight": 0.54
+     "weight": 0.53
     },
     {
      "etf": "00985A",
-     "shares": 267000,
-     "weight": 1.55
+     "shares": 354000,
+     "weight": 2.02
     },
     {
      "etf": "00987A",
@@ -15151,7 +15425,7 @@
     {
      "etf": "00993A",
      "shares": 137000,
-     "weight": 2.75
+     "weight": 2.7
     },
     {
      "etf": "00994A",
@@ -15166,12 +15440,19 @@
     {
      "etf": "00999A",
      "shares": 46000,
-     "weight": 0.74
+     "weight": 0.73
     }
    ],
    "name": "貿聯-KY",
    "quote_date": "2026-12-10",
    "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "INCREASE"
+    },
     {
      "date": "2026-12-10",
      "etf": "00991A",
@@ -15180,9 +15461,9 @@
      "type": "DECREASE"
     }
    ],
-   "total_shares": 11804605,
-   "total_value": 16939608175,
-   "total_weight": 38.9428
+   "total_shares": 11891605,
+   "total_value": 17064453175,
+   "total_weight": 39.3328
   },
   "3693": {
    "close": 487.0,
@@ -15203,7 +15484,7 @@
   },
   "3702": {
    "close": 81.2,
-   "etf_count": 6,
+   "etf_count": 7,
    "etfs": [
     {
      "etf": "00400A",
@@ -15221,9 +15502,14 @@
      "weight": 1.2224
     },
     {
+     "etf": "00985A",
+     "shares": 5076000,
+     "weight": 1.64
+    },
+    {
      "etf": "00993A",
      "shares": 334000,
-     "weight": 0.36
+     "weight": 0.37
     },
     {
      "etf": "00995A",
@@ -15233,15 +15519,23 @@
     {
      "etf": "00999A",
      "shares": 1389000,
-     "weight": 1.22
+     "weight": 1.24
     }
    ],
    "name": "大聯大",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 9615209,
-   "total_value": 780754971,
-   "total_weight": 3.6189
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "ADD"
+    }
+   ],
+   "total_shares": 14691209,
+   "total_value": 1192926171,
+   "total_weight": 5.2889
   },
   "3706": {
    "close": 62.3,
@@ -15327,7 +15621,7 @@
     {
      "etf": "00980A",
      "shares": 771000,
-     "weight": 2.65
+     "weight": 2.66
     },
     {
      "etf": "00981A",
@@ -15342,12 +15636,12 @@
     {
      "etf": "00984A",
      "shares": 442000,
-     "weight": 2.65
+     "weight": 2.66
     },
     {
      "etf": "00985A",
      "shares": 1659000,
-     "weight": 3.52
+     "weight": 3.54
     },
     {
      "etf": "00991A",
@@ -15362,7 +15656,7 @@
     {
      "etf": "00993A",
      "shares": 519000,
-     "weight": 3.8
+     "weight": 3.83
     },
     {
      "etf": "00994A",
@@ -15388,7 +15682,7 @@
    ],
    "total_shares": 63486533,
    "total_value": 34028781688,
-   "total_weight": 70.6147
+   "total_weight": 70.6847
   },
   "4441": {
    "close": 179.5,
@@ -15436,7 +15730,7 @@
     {
      "etf": "00984A",
      "shares": 383000,
-     "weight": 1.02
+     "weight": 1.1
     }
    ],
    "name": "大銀微系統",
@@ -15444,7 +15738,7 @@
    "recent_events": [],
    "total_shares": 385000,
    "total_value": 98560000,
-   "total_weight": 1.0227
+   "total_weight": 1.1027
   },
   "4746": {
    "close": 43.85,
@@ -15453,7 +15747,7 @@
     {
      "etf": "00999A",
      "shares": 156000,
-     "weight": 0.07
+     "weight": 0.08
     }
    ],
    "name": "台耀化學",
@@ -15461,7 +15755,7 @@
    "recent_events": [],
    "total_shares": 156000,
    "total_value": 6840600,
-   "total_weight": 0.07
+   "total_weight": 0.08
   },
   "4749": {
    "close": 630.0,
@@ -15519,7 +15813,7 @@
     {
      "etf": "00984A",
      "shares": 558000,
-     "weight": 0.67
+     "weight": 0.66
     },
     {
      "etf": "00985A",
@@ -15534,7 +15828,7 @@
     {
      "etf": "00999A",
      "shares": 1008000,
-     "weight": 1.19
+     "weight": 1.17
     }
    ],
    "name": "遠傳電信",
@@ -15542,7 +15836,7 @@
    "recent_events": [],
    "total_shares": 2280000,
    "total_value": 239400000,
-   "total_weight": 2.76
+   "total_weight": 2.73
   },
   "4938": {
    "close": 83.1,
@@ -15608,7 +15902,7 @@
     {
      "etf": "00984A",
      "shares": 135000,
-     "weight": 0.55
+     "weight": 0.52
     },
     {
      "etf": "00987A",
@@ -15623,7 +15917,7 @@
     {
      "etf": "00993A",
      "shares": 141000,
-     "weight": 0.7
+     "weight": 0.67
     }
    ],
    "name": "臻鼎-KY",
@@ -15631,7 +15925,7 @@
    "recent_events": [],
    "total_shares": 10770533,
    "total_value": 3705063352,
-   "total_weight": 13.9075
+   "total_weight": 13.8475
   },
   "4961": {
    "close": 183.5,
@@ -15742,7 +16036,7 @@
     {
      "etf": "00980A",
      "shares": 21300,
-     "weight": 1.59
+     "weight": 1.64
     },
     {
      "etf": "00981A",
@@ -15762,7 +16056,7 @@
     {
      "etf": "00993A",
      "shares": 11600,
-     "weight": 1.84
+     "weight": 1.9
     },
     {
      "etf": "00994A",
@@ -15777,7 +16071,7 @@
     {
      "etf": "00999A",
      "shares": 9000,
-     "weight": 1.15
+     "weight": 1.18
     }
    ],
    "name": "信  驊",
@@ -15814,7 +16108,7 @@
    ],
    "total_shares": 1121329,
    "total_value": 13360635035,
-   "total_weight": 44.2336
+   "total_weight": 44.3736
   },
   "5289": {
    "close": 798.0,
@@ -15915,7 +16209,7 @@
     {
      "etf": "00999A",
      "shares": 160000,
-     "weight": 0.75
+     "weight": 0.76
     }
    ],
    "name": "崇越",
@@ -15923,7 +16217,7 @@
    "recent_events": [],
    "total_shares": 745702,
    "total_value": 319906158,
-   "total_weight": 7.1802
+   "total_weight": 7.1902
   },
   "5536": {
    "close": 729.0,
@@ -15974,7 +16268,7 @@
     {
      "etf": "00984A",
      "shares": 1108000,
-     "weight": 0.65
+     "weight": 0.64
     }
    ],
    "name": "上海商銀",
@@ -15982,7 +16276,7 @@
    "recent_events": [],
    "total_shares": 1108000,
    "total_value": 57505200,
-   "total_weight": 0.65
+   "total_weight": 0.64
   },
   "5903": {
    "close": 189.0,
@@ -16018,12 +16312,12 @@
     {
      "etf": "00980A",
      "shares": 209500,
-     "weight": 0.09
+     "weight": 0.1
     },
     {
      "etf": "00999A",
      "shares": 1363000,
-     "weight": 1.05
+     "weight": 1.06
     }
    ],
    "name": "寶雅國際",
@@ -16031,7 +16325,7 @@
    "recent_events": [],
    "total_shares": 2997500,
    "total_value": 211323750,
-   "total_weight": 3.5551
+   "total_weight": 3.5751
   },
   "6121": {
    "close": 280.0,
@@ -16045,7 +16339,7 @@
     {
      "etf": "00999A",
      "shares": 463000,
-     "weight": 1.45
+     "weight": 1.43
     }
    ],
    "name": "新  普",
@@ -16053,26 +16347,7 @@
    "recent_events": [],
    "total_shares": 640425,
    "total_value": 179319000,
-   "total_weight": 1.63
-  },
-  "6138": {
-   "close": 191.5,
-   "etf_count": 0,
-   "etfs": [],
-   "name": "茂達電子",
-   "quote_date": "2026-12-10",
-   "recent_events": [
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "REMOVE"
-    }
-   ],
-   "total_shares": 0,
-   "total_value": 0,
-   "total_weight": 0.0
+   "total_weight": 1.61
   },
   "6139": {
    "close": 591.0,
@@ -16321,7 +16596,7 @@
     {
      "etf": "00980A",
      "shares": 969000,
-     "weight": 3.31
+     "weight": 3.21
     },
     {
      "etf": "00982A",
@@ -16349,7 +16624,7 @@
    "recent_events": [],
    "total_shares": 5710000,
    "total_value": 2934940000,
-   "total_weight": 13.5497
+   "total_weight": 13.4497
   },
   "6214": {
    "close": 181.0,
@@ -16440,7 +16715,7 @@
     {
      "etf": "00980A",
      "shares": 49000,
-     "weight": 1.28
+     "weight": 1.4
     },
     {
      "etf": "00981A",
@@ -16455,7 +16730,7 @@
     {
      "etf": "00984A",
      "shares": 17000,
-     "weight": 0.78
+     "weight": 0.84
     },
     {
      "etf": "00987A",
@@ -16475,7 +16750,7 @@
     {
      "etf": "00993A",
      "shares": 47000,
-     "weight": 2.63
+     "weight": 2.86
     },
     {
      "etf": "00994A",
@@ -16490,7 +16765,7 @@
     {
      "etf": "00999A",
      "shares": 34000,
-     "weight": 1.53
+     "weight": 1.66
     }
    ],
    "name": "旺矽",
@@ -16506,7 +16781,7 @@
    ],
    "total_shares": 7722140,
    "total_value": 34131858800,
-   "total_weight": 82.9583
+   "total_weight": 83.4983
   },
   "6239": {
    "close": 205.0,
@@ -16552,7 +16827,7 @@
     {
      "etf": "00999A",
      "shares": 442000,
-     "weight": 0.73
+     "weight": 0.74
     }
    ],
    "name": "Sigurd Microelectronics",
@@ -16568,7 +16843,7 @@
    ],
    "total_shares": 1513055,
    "total_value": 229227832,
-   "total_weight": 1.9669
+   "total_weight": 1.9769
   },
   "6271": {
    "close": 216.5,
@@ -16592,7 +16867,7 @@
     {
      "etf": "00984A",
      "shares": 724000,
-     "weight": 1.68
+     "weight": 1.76
     },
     {
      "etf": "00995A",
@@ -16613,7 +16888,7 @@
    ],
    "total_shares": 4966642,
    "total_value": 1075277993,
-   "total_weight": 4.02
+   "total_weight": 4.1
   },
   "6274": {
    "close": 663.0,
@@ -16632,7 +16907,7 @@
     {
      "etf": "00980A",
      "shares": 314000,
-     "weight": 1.33
+     "weight": 1.34
     },
     {
      "etf": "00981A",
@@ -16652,7 +16927,7 @@
     {
      "etf": "00993A",
      "shares": 80000,
-     "weight": 0.72
+     "weight": 0.73
     },
     {
      "etf": "00994A",
@@ -16690,7 +16965,7 @@
    ],
    "total_shares": 9775000,
    "total_value": 6480825000,
-   "total_weight": 11.0567
+   "total_weight": 11.0767
   },
   "6278": {
    "close": 184.0,
@@ -16764,12 +17039,12 @@
     {
      "etf": "00985A",
      "shares": 1857000,
-     "weight": 1.48
+     "weight": 1.56
     },
     {
      "etf": "00993A",
      "shares": 168000,
-     "weight": 0.46
+     "weight": 0.49
     },
     {
      "etf": "00995A",
@@ -16782,7 +17057,7 @@
    "recent_events": [],
    "total_shares": 8365856,
    "total_value": 1765195616,
-   "total_weight": 6.8051
+   "total_weight": 6.9151
   },
   "6415": {
    "close": 315.5,
@@ -16825,8 +17100,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 749000,
-     "weight": 3.01
+     "shares": 692000,
+     "weight": 2.75
     },
     {
      "etf": "00995A",
@@ -16836,10 +17111,18 @@
    ],
    "name": "光聖",
    "quote_date": "2026-12-10",
-   "recent_events": [],
-   "total_shares": 910000,
-   "total_value": 907270000,
-   "total_weight": 3.522
+   "recent_events": [
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
+    }
+   ],
+   "total_shares": 853000,
+   "total_value": 850441000,
+   "total_weight": 3.262
   },
   "6446": {
    "close": 1325.0,
@@ -16873,12 +17156,12 @@
     {
      "etf": "00984A",
      "shares": 100424,
-     "weight": 1.46
+     "weight": 1.49
     },
     {
      "etf": "00985A",
      "shares": 206000,
-     "weight": 1.06
+     "weight": 1.09
     },
     {
      "etf": "00991A",
@@ -16888,7 +17171,7 @@
     {
      "etf": "00993A",
      "shares": 25000,
-     "weight": 0.44
+     "weight": 0.46
     },
     {
      "etf": "00995A",
@@ -16909,7 +17192,7 @@
    ],
    "total_shares": 1560424,
    "total_value": 2067561800,
-   "total_weight": 5.9476
+   "total_weight": 6.0276
   },
   "6472": {
    "close": 317.0,
@@ -16939,8 +17222,8 @@
     },
     {
      "etf": "00985A",
-     "shares": 1135000,
-     "weight": 2.42
+     "shares": 1012000,
+     "weight": 2.21
     }
    ],
    "name": "環球晶",
@@ -16952,11 +17235,18 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "REMOVE"
+    },
+    {
+     "date": "2026-12-10",
+     "etf": "00985A",
+     "from_date": "2026-12-09",
+     "to_date": "2026-12-10",
+     "type": "DECREASE"
     }
    ],
-   "total_shares": 1778799,
-   "total_value": 976560651,
-   "total_weight": 3.67
+   "total_shares": 1655799,
+   "total_value": 909033651,
+   "total_weight": 3.46
   },
   "6491": {
    "close": 375.5,
@@ -16987,7 +17277,7 @@
     {
      "etf": "00984A",
      "shares": 3051000,
-     "weight": 2.83
+     "weight": 2.86
     },
     {
      "etf": "00991A",
@@ -16997,7 +17287,7 @@
     {
      "etf": "00993A",
      "shares": 1073000,
-     "weight": 1.21
+     "weight": 1.24
     }
    ],
    "name": "台塑石化",
@@ -17013,7 +17303,7 @@
    ],
    "total_shares": 4256000,
    "total_value": 356227200,
-   "total_weight": 4.3294
+   "total_weight": 4.3894
   },
   "6510": {
    "close": 2365.0,
@@ -17062,7 +17352,7 @@
     {
      "etf": "00993A",
      "shares": 10000,
-     "weight": 0.32
+     "weight": 0.33
     },
     {
      "etf": "00994A",
@@ -17080,7 +17370,7 @@
    "recent_events": [],
    "total_shares": 1136000,
    "total_value": 2686640000,
-   "total_weight": 13.2604
+   "total_weight": 13.2704
   },
   "6515": {
    "close": 3525.0,
@@ -17124,7 +17414,7 @@
     {
      "etf": "00980A",
      "shares": 33000,
-     "weight": 0.73
+     "weight": 0.75
     },
     {
      "etf": "00981A",
@@ -17134,7 +17424,7 @@
     {
      "etf": "00999A",
      "shares": 31000,
-     "weight": 1.19
+     "weight": 1.21
     }
    ],
    "name": "穎崴",
@@ -17157,7 +17447,7 @@
    ],
    "total_shares": 856862,
    "total_value": 3020438550,
-   "total_weight": 9.6673
+   "total_weight": 9.7073
   },
   "6526": {
    "close": 730.0,
@@ -17181,7 +17471,7 @@
     {
      "etf": "00984A",
      "shares": 84000,
-     "weight": 0.7
+     "weight": 0.69
     },
     {
      "etf": "00985A",
@@ -17204,7 +17494,7 @@
    "recent_events": [],
    "total_shares": 595000,
    "total_value": 434350000,
-   "total_weight": 5.4333
+   "total_weight": 5.4233
   },
   "6531": {
    "close": 486.5,
@@ -17238,7 +17528,7 @@
     {
      "etf": "00985A",
      "shares": 1509000,
-     "weight": 2.95
+     "weight": 2.92
     }
    ],
    "name": "愛普",
@@ -17261,7 +17551,7 @@
    ],
    "total_shares": 5334000,
    "total_value": 2594991000,
-   "total_weight": 9.2719
+   "total_weight": 9.2419
   },
   "6669": {
    "close": 1480.0,
@@ -17320,7 +17610,7 @@
     {
      "etf": "00980A",
      "shares": 80105,
-     "weight": 0.78
+     "weight": 0.76
     },
     {
      "etf": "00981A",
@@ -17335,7 +17625,7 @@
     {
      "etf": "00985A",
      "shares": 474036,
-     "weight": 2.83
+     "weight": 2.79
     },
     {
      "etf": "00991A",
@@ -17365,7 +17655,7 @@
     {
      "etf": "00999A",
      "shares": 118225,
-     "weight": 1.97
+     "weight": 1.93
     }
    ],
    "name": "緯穎",
@@ -17377,18 +17667,11 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "DECREASE"
-    },
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "DECREASE"
     }
    ],
    "total_shares": 6237414,
    "total_value": 9231372720,
-   "total_weight": 19.2643
+   "total_weight": 19.1643
   },
   "6670": {
    "close": 279.5,
@@ -17397,7 +17680,7 @@
     {
      "etf": "00984A",
      "shares": 436000,
-     "weight": 1.35
+     "weight": 1.37
     }
    ],
    "name": "復盛應用",
@@ -17405,7 +17688,7 @@
    "recent_events": [],
    "total_shares": 436000,
    "total_value": 121862000,
-   "total_weight": 1.35
+   "total_weight": 1.37
   },
   "6672": {
    "close": 376.5,
@@ -17419,7 +17702,7 @@
     {
      "etf": "00984A",
      "shares": 349000,
-     "weight": 1.54
+     "weight": 1.47
     }
    ],
    "name": "騰輝電子-KY",
@@ -17427,7 +17710,7 @@
    "recent_events": [],
    "total_shares": 2833000,
    "total_value": 1066624500,
-   "total_weight": 3.8734
+   "total_weight": 3.8034
   },
   "6691": {
    "close": 568.0,
@@ -17446,7 +17729,7 @@
     {
      "etf": "00984A",
      "shares": 135000,
-     "weight": 0.88
+     "weight": 0.86
     },
     {
      "etf": "00995A",
@@ -17467,7 +17750,7 @@
    ],
    "total_shares": 1250000,
    "total_value": 710000000,
-   "total_weight": 4.0971
+   "total_weight": 4.0771
   },
   "6715": {
    "close": 261.0,
@@ -17520,15 +17803,7 @@
    ],
    "name": "AES Holding Co Ltd",
    "quote_date": "2026-12-10",
-   "recent_events": [
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 97000,
    "total_value": 63050000,
    "total_weight": 0.7
@@ -17545,12 +17820,12 @@
     {
      "etf": "00984A",
      "shares": 236000,
-     "weight": 0.91
+     "weight": 0.9
     },
     {
      "etf": "00999A",
      "shares": 203000,
-     "weight": 0.77
+     "weight": 0.76
     }
    ],
    "name": "視陽光學股份有限公司",
@@ -17566,7 +17841,7 @@
    ],
    "total_shares": 482000,
    "total_value": 164121000,
-   "total_weight": 2.0868
+   "total_weight": 2.0668
   },
   "6805": {
    "close": 1560.0,
@@ -17610,7 +17885,7 @@
     {
      "etf": "00980A",
      "shares": 54000,
-     "weight": 0.55
+     "weight": 0.54
     },
     {
      "etf": "00981A",
@@ -17625,7 +17900,7 @@
     {
      "etf": "00993A",
      "shares": 30000,
-     "weight": 0.65
+     "weight": 0.64
     },
     {
      "etf": "00994A",
@@ -17640,7 +17915,7 @@
     {
      "etf": "00999A",
      "shares": 42000,
-     "weight": 0.73
+     "weight": 0.72
     }
    ],
    "name": "富世達",
@@ -17656,7 +17931,7 @@
    ],
    "total_shares": 3950663,
    "total_value": 6163034280,
-   "total_weight": 17.4287
+   "total_weight": 17.3987
   },
   "6944": {
    "close": 580.0,
@@ -17704,7 +17979,7 @@
     {
      "etf": "00984A",
      "shares": 178000,
-     "weight": 0.79
+     "weight": 0.77
     }
    ],
    "name": "永擎",
@@ -17712,7 +17987,7 @@
    "recent_events": [],
    "total_shares": 178000,
    "total_value": 68886000,
-   "total_weight": 0.79
+   "total_weight": 0.77
   },
   "7722": {
    "close": 218.5,
@@ -17738,12 +18013,12 @@
     {
      "etf": "00985A",
      "shares": 199000,
-     "weight": 0.95
+     "weight": 1.03
     },
     {
      "etf": "00993A",
      "shares": 7000,
-     "weight": 0.12
+     "weight": 0.13
     }
    ],
    "name": "新代科技",
@@ -17751,7 +18026,7 @@
    "recent_events": [],
    "total_shares": 206000,
    "total_value": 267800000,
-   "total_weight": 1.07
+   "total_weight": 1.16
   },
   "7751": {
    "close": 936.0,
@@ -17760,7 +18035,7 @@
     {
      "etf": "00980A",
      "shares": 91000,
-     "weight": 0.53
+     "weight": 0.55
     }
    ],
    "name": "竑騰科技",
@@ -17768,7 +18043,7 @@
    "recent_events": [],
    "total_shares": 91000,
    "total_value": 85176000,
-   "total_weight": 0.53
+   "total_weight": 0.55
   },
   "7769": {
    "close": 3055.0,
@@ -17807,12 +18082,12 @@
     {
      "etf": "00980A",
      "shares": 75000,
-     "weight": 1.46
+     "weight": 1.48
     },
     {
      "etf": "00985A",
      "shares": 191000,
-     "weight": 2.3
+     "weight": 2.32
     },
     {
      "etf": "00992A",
@@ -17827,7 +18102,7 @@
     {
      "etf": "00999A",
      "shares": 54000,
-     "weight": 1.81
+     "weight": 1.82
     }
    ],
    "name": "鴻  勁",
@@ -17843,7 +18118,7 @@
    ],
    "total_shares": 844270,
    "total_value": 2579244850,
-   "total_weight": 14.1038
+   "total_weight": 14.1538
   },
   "7788": {
    "close": 195.5,
@@ -17952,7 +18227,7 @@
     {
      "etf": "00984A",
      "shares": 293000,
-     "weight": 0.88
+     "weight": 0.87
     },
     {
      "etf": "00992A",
@@ -17970,7 +18245,7 @@
    "recent_events": [],
    "total_shares": 1959253,
    "total_value": 521161298,
-   "total_weight": 3.4153
+   "total_weight": 3.4053
   },
   "8046": {
    "close": 614.0,
@@ -18014,12 +18289,12 @@
     {
      "etf": "00980A",
      "shares": 251000,
-     "weight": 1.06
+     "weight": 0.99
     },
     {
      "etf": "00985A",
      "shares": 558000,
-     "weight": 1.46
+     "weight": 1.36
     },
     {
      "etf": "00991A",
@@ -18034,7 +18309,7 @@
     {
      "etf": "00993A",
      "shares": 269000,
-     "weight": 2.43
+     "weight": 2.27
     },
     {
      "etf": "00995A",
@@ -18044,7 +18319,7 @@
     {
      "etf": "00999A",
      "shares": 106000,
-     "weight": 0.77
+     "weight": 0.72
     }
    ],
    "name": "南電",
@@ -18067,7 +18342,7 @@
    ],
    "total_shares": 11009000,
    "total_value": 6759526000,
-   "total_weight": 26.873
+   "total_weight": 26.493
   },
   "8069": {
    "close": 137.5,
@@ -18076,7 +18351,7 @@
     {
      "etf": "00999A",
      "shares": 955000,
-     "weight": 1.44
+     "weight": 1.45
     }
    ],
    "name": "元太科技工業",
@@ -18084,7 +18359,7 @@
    "recent_events": [],
    "total_shares": 955000,
    "total_value": 131312500,
-   "total_weight": 1.44
+   "total_weight": 1.45
   },
   "8081": {
    "close": 210.0,
@@ -18110,7 +18385,7 @@
     {
      "etf": "00984A",
      "shares": 449000,
-     "weight": 1.01
+     "weight": 0.96
     }
    ],
    "name": "大世科",
@@ -18118,7 +18393,7 @@
    "recent_events": [],
    "total_shares": 449000,
    "total_value": 85310000,
-   "total_weight": 1.01
+   "total_weight": 0.96
   },
   "8150": {
    "close": 70.1,
@@ -18281,7 +18556,7 @@
     {
      "etf": "00984A",
      "shares": 3060000,
-     "weight": 1.75
+     "weight": 1.74
     }
    ],
    "name": "大國鋼",
@@ -18289,7 +18564,7 @@
    "recent_events": [],
    "total_shares": 3060000,
    "total_value": 155142000,
-   "total_weight": 1.75
+   "total_weight": 1.74
   },
   "8464": {
    "close": 365.0,
@@ -18303,7 +18578,7 @@
     {
      "etf": "00984A",
      "shares": 163000,
-     "weight": 0.66
+     "weight": 0.67
     }
    ],
    "name": "億豐綜合工業",
@@ -18311,7 +18586,7 @@
    "recent_events": [],
    "total_shares": 326000,
    "total_value": 118990000,
-   "total_weight": 2.05
+   "total_weight": 2.06
   },
   "8996": {
    "close": 1290.0,
@@ -18365,7 +18640,7 @@
     {
      "etf": "00980A",
      "shares": 58000,
-     "weight": 0.46
+     "weight": 0.48
     },
     {
      "etf": "00981A",
@@ -18380,12 +18655,12 @@
     {
      "etf": "00984A",
      "shares": 49000,
-     "weight": 0.68
+     "weight": 0.71
     },
     {
      "etf": "00985A",
      "shares": 160000,
-     "weight": 0.79
+     "weight": 0.82
     },
     {
      "etf": "00987A",
@@ -18400,7 +18675,7 @@
     {
      "etf": "00993A",
      "shares": 33000,
-     "weight": 0.56
+     "weight": 0.59
     },
     {
      "etf": "00994A",
@@ -18418,7 +18693,7 @@
    "recent_events": [],
    "total_shares": 7502000,
    "total_value": 9677580000,
-   "total_weight": 36.9097
+   "total_weight": 37.0197
   },
   "9802": {
    "close": 58.9,
@@ -18444,7 +18719,7 @@
     {
      "etf": "00984A",
      "shares": 413000,
-     "weight": 0.5
+     "weight": 0.49
     }
    ],
    "name": "中保",
@@ -18452,7 +18727,7 @@
    "recent_events": [],
    "total_shares": 413000,
    "total_value": 43778000,
-   "total_weight": 0.5
+   "total_weight": 0.49
   },
   "9933": {
    "close": 62.5,
@@ -18461,7 +18736,7 @@
     {
      "etf": "00984A",
      "shares": 3566000,
-     "weight": 2.46
+     "weight": 2.5
     }
    ],
    "name": "中鼎",
@@ -18469,7 +18744,7 @@
    "recent_events": [],
    "total_shares": 3566000,
    "total_value": 222875000,
-   "total_weight": 2.46
+   "total_weight": 2.5
   },
   "9939": {
    "close": 125.5,
@@ -18517,20 +18792,12 @@
    ],
    "name": "世紀鋼鐵結構",
    "quote_date": "2026-12-10",
-   "recent_events": [
-    {
-     "date": "2026-12-09",
-     "etf": "00999A",
-     "from_date": "2026-12-08",
-     "to_date": "2026-12-09",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 746000,
    "total_value": 45655200,
    "total_weight": 0.5
   }
  },
- "trend_build_id": "539288d6b554320b",
+ "trend_build_id": "7c573dc48c4b9650",
  "updated": "2026-12-10"
 }
