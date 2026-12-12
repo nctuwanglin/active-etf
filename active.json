@@ -1,5 +1,5 @@
 {
- "build_id": "10dfc2ebba34",
+ "build_id": "b7f2760e91dd",
  "consensus": {
   "decrease": [
    {
@@ -63,7 +63,6 @@
  },
  "crosslinks": {
   "dispo": [
-   "2313",
    "2485",
    "3441",
    "3529",
@@ -76,8 +75,7 @@
    "6690",
    "6865",
    "6870",
-   "6908",
-   "7717",
+   "8155",
    "8466",
    "8996"
   ],
@@ -938,12 +936,12 @@
    ],
    "issuer": "摩根",
    "name": "主動摩根台灣鑫收",
-   "nav": 11.2,
+   "nav": 10.64,
    "nav_date": "2026-12-11",
    "premium_note": null,
-   "premium_pct": -4.64,
+   "premium_pct": 0.38,
    "quote_date": "2026-12-11",
-   "scale": 4281876992.0,
+   "scale": 4120936098.0,
    "status": "ok"
   },
   "00403A": {
@@ -4613,7 +4611,7 @@
    "premium_pct": null,
    "quote_date": "2026-12-11",
    "scale": 15507925965.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00981A": {
    "close": 19.65,
@@ -5909,292 +5907,7 @@
   "00985A": {
    "close": 15.89,
    "data_date": "2026-12-10",
-   "events": [
-    {
-     "adjusted_shares_delta": 1012000,
-     "code": "3036",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "文曄科技",
-     "prev_shares": 4791000,
-     "prev_weight": 3.08,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 5803000,
-     "shares_delta": 1012000,
-     "shares_delta_pct": 21.12,
-     "to_date": "2026-12-10",
-     "type": "INCREASE",
-     "weight": 3.87,
-     "weight_delta": 0.79
-    },
-    {
-     "adjusted_shares_delta": 13000,
-     "code": "2059",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "川湖科技",
-     "prev_shares": 103000,
-     "prev_weight": 2.65,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 116000,
-     "shares_delta": 13000,
-     "shares_delta_pct": 12.62,
-     "to_date": "2026-12-10",
-     "type": "INCREASE",
-     "weight": 3.01,
-     "weight_delta": 0.36
-    },
-    {
-     "adjusted_shares_delta": -1735000,
-     "code": "2303",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "聯華電子",
-     "prev_shares": 10318000,
-     "prev_weight": 3.59,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 8583000,
-     "shares_delta": -1735000,
-     "shares_delta_pct": -16.82,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 3.01,
-     "weight_delta": -0.58
-    },
-    {
-     "adjusted_shares_delta": -57000,
-     "code": "6442",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "光紅建聖",
-     "prev_shares": 749000,
-     "prev_weight": 3.01,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 692000,
-     "shares_delta": -57000,
-     "shares_delta_pct": -7.61,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 2.75,
-     "weight_delta": -0.26
-    },
-    {
-     "adjusted_shares_delta": -49000,
-     "code": "2345",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "智邦科技",
-     "prev_shares": 441000,
-     "prev_weight": 2.95,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 392000,
-     "shares_delta": -49000,
-     "shares_delta_pct": -11.11,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 2.63,
-     "weight_delta": -0.32
-    },
-    {
-     "adjusted_shares_delta": -168000,
-     "code": "2327",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "國巨",
-     "prev_shares": 1834000,
-     "prev_weight": 2.63,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 1666000,
-     "shares_delta": -168000,
-     "shares_delta_pct": -9.16,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 2.44,
-     "weight_delta": -0.19
-    },
-    {
-     "adjusted_shares_delta": -123000,
-     "code": "6488",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "環球晶圓",
-     "prev_shares": 1135000,
-     "prev_weight": 2.42,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 1012000,
-     "shares_delta": -123000,
-     "shares_delta_pct": -10.84,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 2.21,
-     "weight_delta": -0.21
-    },
-    {
-     "adjusted_shares_delta": 87000,
-     "code": "3665",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "貿聯控股（BizLink Holding In",
-     "prev_shares": 267000,
-     "prev_weight": 1.55,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 354000,
-     "shares_delta": 87000,
-     "shares_delta_pct": 32.58,
-     "to_date": "2026-12-10",
-     "type": "INCREASE",
-     "weight": 2.02,
-     "weight_delta": 0.47
-    },
-    {
-     "adjusted_shares_delta": -126000,
-     "code": "3081",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "聯亞光電工業",
-     "prev_shares": 417000,
-     "prev_weight": 2.84,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 291000,
-     "shares_delta": -126000,
-     "shares_delta_pct": -30.22,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 1.96,
-     "weight_delta": -0.88
-    },
-    {
-     "adjusted_shares_delta": 5076000,
-     "code": "3702",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "大聯大控股",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 5076000,
-     "shares_delta": 5076000,
-     "to_date": "2026-12-10",
-     "type": "ADD",
-     "weight": 1.64
-    },
-    {
-     "adjusted_shares_delta": 701000,
-     "code": "2344",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "華邦電子",
-     "prev_shares": 2709000,
-     "prev_weight": 1.19,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 3410000,
-     "shares_delta": 701000,
-     "shares_delta_pct": 25.88,
-     "to_date": "2026-12-10",
-     "type": "INCREASE",
-     "weight": 1.48,
-     "weight_delta": 0.29
-    },
-    {
-     "adjusted_shares_delta": 4142000,
-     "code": "1802",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "台灣玻璃工業",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 4142000,
-     "shares_delta": 4142000,
-     "to_date": "2026-12-10",
-     "type": "ADD",
-     "weight": 1.07
-    },
-    {
-     "adjusted_shares_delta": -1534000,
-     "code": "2609",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "陽明海運",
-     "prev_shares": 5889000,
-     "prev_weight": 1.37,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 4355000,
-     "shares_delta": -1534000,
-     "shares_delta_pct": -26.05,
-     "to_date": "2026-12-10",
-     "type": "DECREASE",
-     "weight": 0.99,
-     "weight_delta": -0.38
-    },
-    {
-     "adjusted_shares_delta": -2177000.0,
-     "code": "1504",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "東元電機",
-     "prev_shares": 2177000,
-     "prev_weight": 0.51,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -2177000,
-     "to_date": "2026-12-10",
-     "type": "REMOVE"
-    },
-    {
-     "adjusted_shares_delta": -403000.0,
-     "code": "1301",
-     "common_holdings_count": 48,
-     "daily_comparable": true,
-     "from_date": "2026-12-09",
-     "method": "median-v1",
-     "name": "台灣塑膠工業",
-     "prev_shares": 403000,
-     "prev_weight": 0.1,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -403000,
-     "to_date": "2026-12-10",
-     "type": "REMOVE"
-    }
-   ],
+   "events": [],
    "holders": 158711.0,
    "holdings": [
     {
@@ -6506,7 +6219,7 @@
    "premium_pct": null,
    "quote_date": "2026-12-11",
    "scale": 25108441412.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00987A": {
    "close": 11.0,
@@ -8678,7 +8391,7 @@
    "premium_pct": null,
    "quote_date": "2026-12-11",
    "scale": 9061676338.0,
-   "status": "ok"
+   "status": "stale"
   }
  },
  "quote_failures": [],
@@ -8749,25 +8462,6 @@
    "total_shares": 2333000,
    "total_value": 182907200,
    "total_weight": 1.52
-  },
-  "1301": {
-   "close": 56.0,
-   "etf_count": 0,
-   "etfs": [],
-   "name": "台灣塑膠工業",
-   "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "REMOVE"
-    }
-   ],
-   "total_shares": 0,
-   "total_value": 0,
-   "total_weight": 0.0
   },
   "1303": {
    "close": 222.5,
@@ -9041,25 +8735,6 @@
    "total_value": 410229172,
    "total_weight": 3.729
   },
-  "1504": {
-   "close": 56.1,
-   "etf_count": 0,
-   "etfs": [],
-   "name": "東元電機",
-   "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "REMOVE"
-    }
-   ],
-   "total_shares": 0,
-   "total_value": 0,
-   "total_weight": 0.0
-  },
   "1519": {
    "close": 483.0,
    "etf_count": 1,
@@ -9288,15 +8963,7 @@
    ],
    "name": "台玻",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 6532000,
    "total_value": 391266800,
    "total_weight": 2.8
@@ -9542,13 +9209,6 @@
      "from_date": "2026-12-09",
      "to_date": "2026-12-10",
      "type": "INCREASE"
-    },
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "INCREASE"
     }
    ],
    "total_shares": 2080094,
@@ -9711,15 +9371,7 @@
    ],
    "name": "聯華電子",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 101083000,
    "total_value": 8430322200,
    "total_weight": 15.1526
@@ -10017,15 +9669,7 @@
    ],
    "name": "國巨",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 34936000,
    "total_value": 11563816000,
    "total_weight": 10.2705
@@ -10224,15 +9868,7 @@
    ],
    "name": "華邦電",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 8106000,
    "total_value": 818706000,
    "total_weight": 5.4592
@@ -10339,15 +9975,7 @@
    ],
    "name": "智邦",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 18277343,
    "total_value": 28055721505,
    "total_weight": 49.6882
@@ -11718,15 +11346,7 @@
    ],
    "name": "陽明",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 6758000,
    "total_value": 373041600,
    "total_weight": 2.53
@@ -12746,15 +12366,7 @@
    ],
    "name": "文曄",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 9841206,
    "total_value": 1613957784,
    "total_weight": 7.5614
@@ -13075,15 +12687,7 @@
    ],
    "name": "聯  亞",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 1963832,
    "total_value": 2994843800,
    "total_weight": 36.5409
@@ -14335,13 +13939,6 @@
      "from_date": "2026-12-10",
      "to_date": "2026-12-11",
      "type": "DECREASE"
-    },
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "INCREASE"
     }
    ],
    "total_shares": 11472605,
@@ -14407,15 +14004,7 @@
    ],
    "name": "大聯大",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 14691209,
    "total_value": 1172358478,
    "total_weight": 5.4013
@@ -15917,15 +15506,7 @@
    ],
    "name": "光聖",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 853000,
    "total_value": 765994000,
    "total_weight": 3.262
@@ -16026,15 +15607,7 @@
    ],
    "name": "環球晶",
    "quote_date": "2026-12-11",
-   "recent_events": [
-    {
-     "date": "2026-12-10",
-     "etf": "00985A",
-     "from_date": "2026-12-09",
-     "to_date": "2026-12-10",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 1655799,
    "total_value": 836178495,
    "total_weight": 3.46
@@ -17523,6 +17096,6 @@
    "total_weight": 0.5
   }
  },
- "trend_build_id": "cf94dee88d9f67fa",
+ "trend_build_id": "f598e33ce6474f1d",
  "updated": "2026-12-11"
 }
