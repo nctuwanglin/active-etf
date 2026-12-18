@@ -1,5 +1,5 @@
 {
- "build_id": "4e5fdf30b60d",
+ "build_id": "60aaa6281802",
  "consensus": {
   "decrease": [
    {
@@ -54,12 +54,11 @@
     "code": "3105",
     "etfs": [
      "00407A",
-     "00987A",
      "00995A"
     ],
     "from_date": "2026-12-17",
     "name": "穩懋",
-    "shares_delta": 123000,
+    "shares_delta": 63000,
     "to_date": "2026-12-18"
    },
    {
@@ -100,19 +99,21 @@
  },
  "crosslinks": {
   "dispo": [
+   "1795",
    "1799",
    "3051",
    "3529",
    "3564",
    "4174",
    "5490",
+   "6241",
    "6245",
    "6274",
    "6423",
    "6590",
    "6865",
-   "8046",
-   "8155"
+   "7717",
+   "8046"
   ],
   "notes": {
    "1503": "https://nctuwanglin.github.io/stock-research-notes/1503-shihlin-electric.html",
@@ -3721,24 +3722,7 @@
   "00416A": {
    "close": 7.6,
    "data_date": "2026-12-18",
-   "events": [
-    {
-     "adjusted_shares_delta": 200000,
-     "code": "3596",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-17",
-     "method": "median-v1",
-     "name": "智易",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 200000,
-     "shares_delta": 200000,
-     "to_date": "2026-12-18",
-     "type": "ADD",
-     "weight": 0.5067
-    }
-   ],
+   "events": [],
    "holders": null,
    "holdings": [
     {
@@ -3912,7 +3896,7 @@
    "premium_pct": -0.39,
    "quote_date": "2026-12-18",
    "scale": 6196435787.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00418A": {
    "close": 8.05,
@@ -6068,60 +6052,7 @@
   "00987A": {
    "close": 11.34,
    "data_date": "2026-12-18",
-   "events": [
-    {
-     "adjusted_shares_delta": 16000,
-     "code": "2330",
-     "common_holdings_count": 19,
-     "daily_comparable": true,
-     "from_date": "2026-12-17",
-     "method": "median-v1",
-     "name": "台積電",
-     "prev_shares": 38000,
-     "prev_weight": 4.5936,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 54000,
-     "shares_delta": 16000,
-     "shares_delta_pct": 42.11,
-     "to_date": "2026-12-18",
-     "type": "INCREASE",
-     "weight": 6.7823,
-     "weight_delta": 2.1887
-    },
-    {
-     "adjusted_shares_delta": 530000,
-     "code": "3264",
-     "common_holdings_count": 19,
-     "daily_comparable": true,
-     "from_date": "2026-12-17",
-     "method": "median-v1",
-     "name": "欣銓",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 530000,
-     "shares_delta": 530000,
-     "to_date": "2026-12-18",
-     "type": "ADD",
-     "weight": 4.6205
-    },
-    {
-     "adjusted_shares_delta": 60000,
-     "code": "3105",
-     "common_holdings_count": 19,
-     "daily_comparable": true,
-     "from_date": "2026-12-17",
-     "method": "median-v1",
-     "name": "穩懋",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 60000,
-     "shares_delta": 60000,
-     "to_date": "2026-12-18",
-     "type": "ADD",
-     "weight": 2.0781
-    }
-   ],
+   "events": [],
    "holders": null,
    "holdings": [
     {
@@ -6259,7 +6190,7 @@
    "premium_pct": -0.35,
    "quote_date": "2026-12-18",
    "scale": 1691900477.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00991A": {
    "close": 11.63,
@@ -9733,15 +9664,7 @@
    ],
    "name": "台積電",
    "quote_date": "2026-12-18",
-   "recent_events": [
-    {
-     "date": "2026-12-18",
-     "etf": "00987A",
-     "from_date": "2026-12-17",
-     "to_date": "2026-12-18",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 53481344,
    "total_value": 113647856000,
    "total_weight": 282.9089
@@ -12757,13 +12680,6 @@
     },
     {
      "date": "2026-12-18",
-     "etf": "00987A",
-     "from_date": "2026-12-17",
-     "to_date": "2026-12-18",
-     "type": "ADD"
-    },
-    {
-     "date": "2026-12-18",
      "etf": "00995A",
      "from_date": "2026-12-17",
      "to_date": "2026-12-18",
@@ -13108,15 +13024,7 @@
    ],
    "name": "欣  銓",
    "quote_date": "2026-12-18",
-   "recent_events": [
-    {
-     "date": "2026-12-18",
-     "etf": "00987A",
-     "from_date": "2026-12-17",
-     "to_date": "2026-12-18",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 15688633,
    "total_value": 2314073368,
    "total_weight": 13.0822
@@ -13557,15 +13465,7 @@
    ],
    "name": "智  易",
    "quote_date": "2026-12-18",
-   "recent_events": [
-    {
-     "date": "2026-12-18",
-     "etf": "00416A",
-     "from_date": "2026-12-17",
-     "to_date": "2026-12-18",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 1076985,
    "total_value": 169086645,
    "total_weight": 0.9467
@@ -16922,6 +16822,6 @@
    "total_weight": 0.52
   }
  },
- "trend_build_id": "95ab3d1968082203",
+ "trend_build_id": "40400ac174aeecf6",
  "updated": "2026-12-18"
 }
