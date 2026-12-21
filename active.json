@@ -1,5 +1,5 @@
 {
- "build_id": "1bd7defce90e",
+ "build_id": "30837568dbf1",
  "consensus": {
   "decrease": [
    {
@@ -26,17 +26,6 @@
    }
   ],
   "increase": [
-   {
-    "code": "1519",
-    "etfs": [
-     "00405A",
-     "00406A"
-    ],
-    "from_date": "2026-12-18",
-    "name": "華城",
-    "shares_delta": 710000,
-    "to_date": "2026-12-21"
-   },
    {
     "code": "2049",
     "etfs": [
@@ -135,19 +124,18 @@
   "dispo": [
    "1795",
    "1799",
-   "3051",
-   "3529",
    "3564",
    "4174",
-   "5490",
    "6241",
-   "6245",
    "6274",
    "6423",
    "6590",
+   "6614",
    "6865",
    "7717",
-   "8046"
+   "8046",
+   "8272",
+   "8932"
   ],
   "notes": {
    "1503": "https://nctuwanglin.github.io/stock-research-notes/1503-shihlin-electric.html",
@@ -1704,44 +1692,7 @@
   "00405A": {
    "close": 6.41,
    "data_date": "2026-12-21",
-   "events": [
-    {
-     "adjusted_shares_delta": -200000,
-     "code": "3665",
-     "common_holdings_count": 34,
-     "daily_comparable": true,
-     "from_date": "2026-12-18",
-     "method": "median-v1",
-     "name": "貿聯-KY",
-     "prev_shares": 500000,
-     "prev_weight": 3.7133,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 300000,
-     "shares_delta": -200000,
-     "shares_delta_pct": -40.0,
-     "to_date": "2026-12-21",
-     "type": "DECREASE",
-     "weight": 2.1772,
-     "weight_delta": -1.5361
-    },
-    {
-     "adjusted_shares_delta": 150000,
-     "code": "1519",
-     "common_holdings_count": 34,
-     "daily_comparable": true,
-     "from_date": "2026-12-18",
-     "method": "median-v1",
-     "name": "華城",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 150000,
-     "shares_delta": 150000,
-     "to_date": "2026-12-21",
-     "type": "ADD",
-     "weight": 0.5144
-    }
-   ],
+   "events": [],
    "holders": 133513.0,
    "holdings": [
     {
@@ -1963,7 +1914,7 @@
    "premium_pct": 0.0,
    "quote_date": "2026-12-21",
    "scale": 18049911620.0,
-   "status": "ok"
+   "status": "stale"
   },
   "00406A": {
    "close": 6.44,
@@ -9147,13 +9098,6 @@
    "recent_events": [
     {
      "date": "2026-12-21",
-     "etf": "00405A",
-     "from_date": "2026-12-18",
-     "to_date": "2026-12-21",
-     "type": "ADD"
-    },
-    {
-     "date": "2026-12-21",
      "etf": "00406A",
      "from_date": "2026-12-18",
      "to_date": "2026-12-21",
@@ -14464,15 +14408,7 @@
    ],
    "name": "貿聯-KY",
    "quote_date": "2026-12-21",
-   "recent_events": [
-    {
-     "date": "2026-12-21",
-     "etf": "00405A",
-     "from_date": "2026-12-18",
-     "to_date": "2026-12-21",
-     "type": "DECREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 10365605,
    "total_value": 13578942550,
    "total_weight": 26.9001
@@ -17591,6 +17527,6 @@
    "total_weight": 0.52
   }
  },
- "trend_build_id": "152ae576b8f21efc",
+ "trend_build_id": "bf16d276d39ae76c",
  "updated": "2026-12-21"
 }
