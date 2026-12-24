@@ -2,11 +2,12 @@
  "00400A": {
   "adapter": "cathay",
   "code": "00400A",
+  "disabled_reason": "2026-12-24 使用者選擇停止追蹤:國泰投信官網對程式讀取一律回 HTTP 403,已連續 10 個交易日沒有新資料,且無其他公開官方來源。",
   "first_snapshot_date": null,
   "issuer": "國泰",
   "market": "tw",
   "name": "主動國泰動能高息",
-  "status": "active",
+  "status": "disabled",
   "tw_weight": 95.63
  },
  "00401A": {
