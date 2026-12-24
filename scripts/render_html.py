@@ -243,9 +243,9 @@ const notes = DATA.crosslinks.notes || {};
 function stockCell(code, name) {
   // name 來自投信網站爬回來的資料,不是使用者輸入,但仍是外部字串——
   // 一律 esc() 再塞進 innerHTML,不要賭它永遠乾淨。
-  let h = '<span class="mono">' + code + '</span> ' + esc(name || '');
+  let h = '<span class="mono">' + esc(code) + '</span> ' + esc(name || '');
   if (dispoSet.has(code)) h += ' <span class="pill p-dispo"><span class="g">!</span>處置</span>';
-  if (notes[code]) h += ' <a href="' + notes[code] + '" target="_blank" rel="noopener" title="研究筆記"'
+  if (notes[code]) h += ' <a href="' + esc(notes[code]) + '" target="_blank" rel="noopener" title="研究筆記"'
     + ' class="pill p-note" style="text-decoration:none"><span class="g">◆</span>筆記</a>';
   return h;
 }
@@ -342,7 +342,7 @@ function renderConsensusTable(rows, dir) {
       '<td data-l="檔數" class="num ' + dir + '">' + r.etfs.length + '</td>' +
       lotsAmtCells(r, dir) +
       '<td data-l="ETF" class="etflist" style="white-space:normal">' +
-      r.etfs.map(e => '<span class="mono">' + e + '</span>').join('、') +
+      r.etfs.map(e => '<span class="mono">' + esc(e) + '</span>').join('、') +
       '</td></tr>').join('') + '</tbody></table></div>';
 }
 
@@ -459,7 +459,7 @@ const TRACKED_N = Object.values(DATA.etfs).filter(e => (e.holdings || []).length
 function etfListCell(codes) {
   if (TRACKED_N && codes.length === TRACKED_N)
     return '<span style="color:var(--ink-mute)">全部 ' + TRACKED_N + ' 檔</span>';
-  return codes.map(c => '<span class="mono">' + c + '</span>').join('、');
+  return codes.map(c => '<span class="mono">' + esc(c) + '</span>').join('、');
 }
 
 function paintRanking() {
@@ -518,7 +518,7 @@ function lookup(q) {
   const cand = others.length
     ? '<div class="note" style="margin:-.3rem 0 .7rem">其他符合:' +
       others.map(([c, st]) =>
-        '<a href="#" class="cand" data-c="' + c + '"><span class="mono">' + c +
+        '<a href="#" class="cand" data-c="' + esc(c) + '"><span class="mono">' + esc(c) +
         '</span> ' + esc(st.name) + '</a>').join('、') + '</div>'
     : '';
 

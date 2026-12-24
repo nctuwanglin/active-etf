@@ -129,6 +129,10 @@ def validate_holdings(holdings, etf_code):
         # 空代號通常是把「現金」「合計」那種列當成持股抓進來了
         if not code:
             raise AdapterError("{}: 出現空的持股代號(誤抓合計/現金列?)".format(etf_code))
+        # 代號來自外部網站,會進到頁面;海外代號含空白與斜線(如 'BA/ LN'),
+        # 所以只擋 HTML 特殊字元與控制字元,不用固定格式。
+        if any(ch in "<>&\"'`" or ord(ch) < 32 for ch in code):
+            raise AdapterError("{}: 持股代號含不允許字元 {!r}".format(etf_code, code))
         # 重複代號兩邊結論會不一致:diffengine 用 dict 會覆蓋(少算),
         # 反查卻會累加(多算)。同一份資料算出兩種答案,寧可當場擋下。
         if code in seen:

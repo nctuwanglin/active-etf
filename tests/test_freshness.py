@@ -183,5 +183,16 @@ class PresentationDataTests(unittest.TestCase):
         self.assertEqual((reg["00422A"]["market"], reg["00981A"]["market"]), ("foreign", "tw"))
 
 
+class HoldingCodeSafetyTests(unittest.TestCase):
+    def test_markup_in_code_is_rejected_but_foreign_codes_pass(self):
+        from adapters.base import AdapterError, Holding, validate_holdings
+        rows = [Holding(code='BA/ LN', name='BAE', shares=1, weight=50.0),
+                Holding(code='2330', name='台積電', shares=1, weight=50.0)]
+        self.assertEqual([h.code for h in validate_holdings(rows, 'X')], ['BA/ LN', '2330'])
+        for bad in ('"><img src=x>', "2330'", '23&30'):
+            with self.assertRaises(AdapterError):
+                validate_holdings([rows[0], Holding(code=bad, name='x', shares=1, weight=50.0)], 'X')
+
+
 if __name__ == "__main__":
     unittest.main()
