@@ -1,5 +1,5 @@
 {
- "build_id": "49f7d0eb1fdb",
+ "build_id": "9c373a44d554",
  "consensus": {
   "decrease": [
    {
@@ -36,17 +36,6 @@
     "to_date": "2026-12-24"
    },
    {
-    "code": "6187",
-    "etfs": [
-     "00407A",
-     "00416A"
-    ],
-    "from_date": "2026-12-23",
-    "name": "萬潤",
-    "shares_delta": -211000,
-    "to_date": "2026-12-24"
-   },
-   {
     "code": "6223",
     "etfs": [
      "00407A",
@@ -61,13 +50,12 @@
    {
     "code": "6510",
     "etfs": [
-     "00416A",
      "00982A",
      "00995A"
     ],
     "from_date": "2026-12-23",
     "name": "精測",
-    "shares_delta": -220000.0,
+    "shares_delta": -104000.0,
     "to_date": "2026-12-24"
    },
    {
@@ -1560,7 +1548,7 @@
    "premium_pct": 0.0,
    "quote_date": "2026-12-24",
    "scale": 16726862815.0,
-   "status": "ok",
+   "status": "stale",
    "suspended": false
   },
   "00406A": {
@@ -3400,128 +3388,7 @@
   "00416A": {
    "close": 7.09,
    "data_date": "2026-12-24",
-   "events": [
-    {
-     "adjusted_shares_delta": 102000,
-     "code": "2379",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "瑞昱",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 102000,
-     "shares_delta": 102000,
-     "to_date": "2026-12-24",
-     "type": "ADD",
-     "weight": 1.4746
-    },
-    {
-     "adjusted_shares_delta": 121000,
-     "code": "6231",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "系微",
-     "prev_shares": 179000,
-     "prev_weight": 0.9054,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 300000,
-     "shares_delta": 121000,
-     "shares_delta_pct": 67.6,
-     "to_date": "2026-12-24",
-     "type": "INCREASE",
-     "weight": 1.4684,
-     "weight_delta": 0.563
-    },
-    {
-     "adjusted_shares_delta": -59000,
-     "code": "6187",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "萬潤",
-     "prev_shares": 170000,
-     "prev_weight": 1.8496,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 111000,
-     "shares_delta": -59000,
-     "shares_delta_pct": -34.71,
-     "to_date": "2026-12-24",
-     "type": "DECREASE",
-     "weight": 1.1794,
-     "weight_delta": -0.6702
-    },
-    {
-     "adjusted_shares_delta": 100000,
-     "code": "3406",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "玉晶光",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 100000,
-     "shares_delta": 100000,
-     "to_date": "2026-12-24",
-     "type": "ADD",
-     "weight": 1.1322
-    },
-    {
-     "adjusted_shares_delta": -116000.0,
-     "code": "6510",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "精測",
-     "prev_shares": 116000,
-     "prev_weight": 3.5309,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -116000,
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    },
-    {
-     "adjusted_shares_delta": -44000.0,
-     "code": "6515",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "穎崴",
-     "prev_shares": 44000,
-     "prev_weight": 2.0812,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -44000,
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    },
-    {
-     "adjusted_shares_delta": -25000.0,
-     "code": "3008",
-     "common_holdings_count": 26,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "大立光",
-     "prev_shares": 25000,
-     "prev_weight": 1.7061,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -25000,
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    }
-   ],
+   "events": [],
    "holders": null,
    "holdings": [
     {
@@ -3703,7 +3570,7 @@
    "premium_pct": 0.28,
    "quote_date": "2026-12-24",
    "scale": 5741122743.0,
-   "status": "ok",
+   "status": "stale",
    "suspended": false
   },
   "00418A": {
@@ -6128,40 +5995,7 @@
   "00987A": {
    "close": 10.56,
    "data_date": "2026-12-24",
-   "events": [
-    {
-     "adjusted_shares_delta": 67000,
-     "code": "2395",
-     "common_holdings_count": 17,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "研華",
-     "quality": "ok",
-     "scale": 1.0,
-     "shares": 67000,
-     "shares_delta": 67000,
-     "to_date": "2026-12-24",
-     "type": "ADD",
-     "weight": 3.4463
-    },
-    {
-     "adjusted_shares_delta": -580000.0,
-     "code": "1815",
-     "common_holdings_count": 17,
-     "daily_comparable": true,
-     "from_date": "2026-12-23",
-     "method": "median-v1",
-     "name": "富喬",
-     "prev_shares": 580000,
-     "prev_weight": 3.371,
-     "quality": "ok",
-     "scale": 1.0,
-     "shares_delta": -580000,
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    }
-   ],
+   "events": [],
    "holders": null,
    "holdings": [
     {
@@ -6283,7 +6117,7 @@
    "premium_pct": 0.09,
    "quote_date": "2026-12-24",
    "scale": 1568898654.0,
-   "status": "ok",
+   "status": "stale",
    "suspended": false
   },
   "00991A": {
@@ -8984,15 +8818,7 @@
    "focus_close": 86.9,
    "name": "富喬",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00987A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 26932868,
    "total_value": 2340466229,
    "total_weight": 4.2405
@@ -10360,15 +10186,7 @@
    "focus_close": 830.0,
    "name": "瑞昱",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 1419000,
    "total_value": 1177770000,
    "total_weight": 10.5807
@@ -10668,15 +10486,7 @@
    "focus_close": 807.0,
    "name": "研華",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00987A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 3665000,
    "total_value": 2957655000,
    "total_weight": 23.3536
@@ -12152,13 +11962,6 @@
      "from_date": "2026-12-23",
      "to_date": "2026-12-24",
      "type": "INCREASE"
-    },
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
     }
    ],
    "total_shares": 1969200,
@@ -13303,15 +13106,7 @@
    "focus_close": 650.0,
    "name": "玉晶光",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "ADD"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 484000,
    "total_value": 314600000,
    "total_weight": 3.4522
@@ -14963,13 +14758,6 @@
      "from_date": "2026-12-23",
      "to_date": "2026-12-24",
      "type": "DECREASE"
-    },
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "DECREASE"
     }
    ],
    "total_shares": 928000,
@@ -15259,15 +15047,7 @@
    "focus_close": 281.0,
    "name": "系微",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "INCREASE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 300000,
    "total_value": 84300000,
    "total_weight": 1.4684
@@ -15742,13 +15522,6 @@
    "recent_events": [
     {
      "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    },
-    {
-     "date": "2026-12-24",
      "etf": "00982A",
      "from_date": "2026-12-23",
      "to_date": "2026-12-24",
@@ -15819,15 +15592,7 @@
    "focus_close": 2640.0,
    "name": "穎崴",
    "quote_date": "2026-12-24",
-   "recent_events": [
-    {
-     "date": "2026-12-24",
-     "etf": "00416A",
-     "from_date": "2026-12-23",
-     "to_date": "2026-12-24",
-     "type": "REMOVE"
-    }
-   ],
+   "recent_events": [],
    "total_shares": 785100,
    "total_value": 2072664000,
    "total_weight": 6.6363
@@ -17099,6 +16864,6 @@
    "total_weight": 0.57
   }
  },
- "trend_build_id": "d7b39a1b42d718fd",
+ "trend_build_id": "91cd3bf747685fde",
  "updated": "2026-12-24"
 }
