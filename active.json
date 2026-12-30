@@ -1,5 +1,5 @@
 {
- "build_id": "66948a113cf8",
+ "build_id": "b533526c54a1",
  "consensus": {
   "decrease": [
    {
@@ -87,13 +87,17 @@
  "crosslinks": {
   "dispo": [
    "3259",
+   "3664",
+   "4174",
    "4198",
    "5212",
+   "5388",
    "6241",
-   "6590",
    "6614",
-   "7717",
-   "7819"
+   "7765",
+   "7819",
+   "7823",
+   "9103"
   ],
   "notes": {
    "1503": "https://nctuwanglin.github.io/stock-research-notes/1503-shihlin-electric.html",
