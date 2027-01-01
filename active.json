@@ -1,5 +1,5 @@
 {
- "build_id": "9de5f9c129ad",
+ "build_id": "1a432d2d3760",
  "consensus": {
   "decrease": [
    {
@@ -96,11 +96,12 @@
     "code": "6285",
     "etfs": [
      "00408A",
+     "00416A",
      "00994A"
     ],
     "from_date": "2026-12-30",
     "name": "啟碁",
-    "shares_delta": 200000,
+    "shares_delta": 333000,
     "to_date": "2026-12-31"
    },
    {
@@ -3254,7 +3255,44 @@
   "00416A": {
    "close": 7.26,
    "data_date": "2026-12-31",
-   "events": [],
+   "events": [
+    {
+     "adjusted_shares_delta": 50000,
+     "code": "6231",
+     "common_holdings_count": 27,
+     "daily_comparable": true,
+     "from_date": "2026-12-30",
+     "method": "median-v1",
+     "name": "系微",
+     "prev_shares": 300000,
+     "prev_weight": 1.4131,
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 350000,
+     "shares_delta": 50000,
+     "shares_delta_pct": 16.67,
+     "to_date": "2026-12-31",
+     "type": "INCREASE",
+     "weight": 1.6397,
+     "weight_delta": 0.2266
+    },
+    {
+     "adjusted_shares_delta": 133000,
+     "code": "6285",
+     "common_holdings_count": 27,
+     "daily_comparable": true,
+     "from_date": "2026-12-30",
+     "method": "median-v1",
+     "name": "啟碁",
+     "quality": "ok",
+     "scale": 1.0,
+     "shares": 133000,
+     "shares_delta": 133000,
+     "to_date": "2026-12-31",
+     "type": "ADD",
+     "weight": 0.6478
+    }
+   ],
    "holders": null,
    "holdings": [
     {
@@ -3436,7 +3474,7 @@
    "premium_pct": -0.55,
    "quote_date": "2026-12-31",
    "scale": 5912789482.0,
-   "status": "stale",
+   "status": "ok",
    "suspended": false
   },
   "00418A": {
@@ -6080,7 +6118,7 @@
    "premium_pct": -0.55,
    "quote_date": "2026-12-31",
    "scale": 1703318030.0,
-   "status": "stale",
+   "status": "ok",
    "suspended": false
   },
   "00991A": {
@@ -15126,7 +15164,15 @@
    "focus_close": 277.0,
    "name": "系微",
    "quote_date": "2026-12-31",
-   "recent_events": [],
+   "recent_events": [
+    {
+     "date": "2026-12-31",
+     "etf": "00416A",
+     "from_date": "2026-12-30",
+     "to_date": "2026-12-31",
+     "type": "INCREASE"
+    }
+   ],
    "total_shares": 350000,
    "total_value": 96950000,
    "total_weight": 1.6397
@@ -15371,6 +15417,13 @@
      "from_date": "2026-12-30",
      "to_date": "2026-12-31",
      "type": "INCREASE"
+    },
+    {
+     "date": "2026-12-31",
+     "etf": "00416A",
+     "from_date": "2026-12-30",
+     "to_date": "2026-12-31",
+     "type": "ADD"
     },
     {
      "date": "2026-12-31",
@@ -16957,6 +17010,6 @@
    "total_weight": 0.55
   }
  },
- "trend_build_id": "a368710f2db63b78",
+ "trend_build_id": "a738be968bce1ea9",
  "updated": "2026-12-31"
 }
